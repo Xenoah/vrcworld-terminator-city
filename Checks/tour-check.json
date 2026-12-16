@@ -1,0 +1,88 @@
+{
+  "camera_script": "a8491187c07515e040b96e784b1e88b510d6f3e661776cf66875d0ecdedf8b11",
+  "fps": 24,
+  "frames": 1296,
+  "near_m": 0.05,
+  "aspect": "16:9",
+  "rays_per_frame": 45,
+  "individual_assembly_rays": 2216160,
+  "shots": [
+    {
+      "name": "観測窓",
+      "frames": 144,
+      "minimum_forward_depth_m": 0.5725,
+      "time": 5.958333333333333,
+      "clipped_rays": 0
+    },
+    {
+      "name": "保守車 Kestrel 06",
+      "frames": 96,
+      "minimum_forward_depth_m": 0.49163,
+      "time": 6.208333333333333,
+      "clipped_rays": 0
+    },
+    {
+      "name": "深宇宙通信局",
+      "frames": 120,
+      "minimum_forward_depth_m": 0.61487,
+      "time": 10.458333333333334,
+      "clipped_rays": 0
+    },
+    {
+      "name": "与圧回廊 T1",
+      "frames": 96,
+      "minimum_forward_depth_m": 1.376,
+      "time": 17.833333333333332,
+      "clipped_rays": 0
+    },
+    {
+      "name": "居住区 HAB 03",
+      "frames": 96,
+      "minimum_forward_depth_m": 1.42199,
+      "time": 20.375,
+      "clipped_rays": 0
+    },
+    {
+      "name": "路面点検",
+      "frames": 120,
+      "minimum_forward_depth_m": 1.65814,
+      "time": 27.958333333333332,
+      "clipped_rays": 0
+    },
+    {
+      "name": "試料搬送 E2",
+      "frames": 168,
+      "minimum_forward_depth_m": 2.04657,
+      "time": 34.958333333333336,
+      "clipped_rays": 0
+    },
+    {
+      "name": "水耕栽培室",
+      "frames": 96,
+      "minimum_forward_depth_m": 1.27658,
+      "time": 38.958333333333336,
+      "clipped_rays": 0
+    },
+    {
+      "name": "第7クレーター",
+      "frames": 96,
+      "minimum_forward_depth_m": 0.65052,
+      "time": 39.0,
+      "clipped_rays": 0
+    },
+    {
+      "name": "東補給場 IBIS 12",
+      "frames": 96,
+      "minimum_forward_depth_m": 17.97743,
+      "time": 43.0,
+      "clipped_rays": 0
+    },
+    {
+      "name": "月面都市 Terminator City",
+      "frames": 168,
+      "minimum_forward_depth_m": 22.97491,
+      "time": 53.625,
+      "clipped_rays": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "assets": [
+    {
+      "origin": "unpacked",
+      "entries": 365,
+      "sha256": "26366e2c2218443ce54e1f1c39b3e3591ef9b29598791d969a982e6f99d8543d"
+    },
+    {
+      "origin": "master",
+      "entries": 365,
+      "sha256": "26366e2c2218443ce54e1f1c39b3e3591ef9b29598791d969a982e6f99d8543d"
+    },
+    {
+      "origin": "from_empty_blender",
+      "entries": 365,
+      "sha256": "26366e2c2218443ce54e1f1c39b3e3591ef9b29598791d969a982e6f99d8543d"
+    }
+  ],
+  "matching_outputs": {
+    "unitypackage": {
+      "matched_files": 3,
+      "sha256": "55ec809685f74ad54dbfe67d50c74f3432a8bb76b6dc2f9f1e6c2dd924740fe5"
+    },
+    "html": {
+      "matched_files": 2,
+      "sha256": "533a1335170abc283f466b6d84a84a2470df8cb1d840d86097ca5a2b29d37d78"
+    },
+    "glb": {
+      "matched_files": 2,
+      "sha256": "c28bcc52287d9cc12143033562657bed575bb38ddb786af2bbb02b1511c8f95d"
+    }
+  },
+  "source_blend": "714f2c2a7e9937286b62b2b2596ec374fdc7403ade99623eb91fbae858db4b69",
+  "new_blend": "65c3354460592c5285677cf227e26f95bdd4cc0b27f0eb943376d0e3419f10e0",
+  "blender_version": "4.3.2",
+  "evaluated_object_counts_equal": true,
+  "rig_json_sha256": "7f1752f983e8c2422e166dd530df2c03ddcd67c3687ffa67c6b6e737fd5dc938",
+  "canonical_geometry_sha256": "9ba229f30e3a82eb095b319977255dd079c3435a84b5798c58d1cddee7153cc2",
+  "runtime_geometry_sha256": "3f842ba73cda5b8c15ee0ba1533c4aed434df064541e13887639fd2c93f760f1",
+  "note": "Fresh Blender saves embed session-specific state. Compare evaluated data and finished files, not the serialized .blend container.",
+  "public_master_sha256": "482e256efeaccfed71e659ea64444fe6625f69e3765bdc63c0ab5f4b241123ea",
+  "public_master_note": "Historical test of the authoring copy. Packed paths and file browser settings were made relative for distribution. Mesh export, rig, packed textures and 139150 sampled poses match."
+}

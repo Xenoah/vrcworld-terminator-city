@@ -1,0 +1,98 @@
+{
+  "static_triangles": 611798,
+  "panoramas": [
+    {
+      "region": "road",
+      "centre": [
+        0,
+        1.2,
+        -13
+      ],
+      "directions": 508032,
+      "mean_energy": 0.03429,
+      "black_fraction": 0.40482
+    },
+    {
+      "region": "observation",
+      "centre": [
+        0,
+        1.61,
+        0
+      ],
+      "directions": 508032,
+      "mean_energy": 0.07397,
+      "black_fraction": 0.00918
+    },
+    {
+      "region": "habitat",
+      "centre": [
+        0,
+        1.58,
+        16.4
+      ],
+      "directions": 508032,
+      "mean_energy": 0.1321,
+      "black_fraction": 0.0
+    },
+    {
+      "region": "lock",
+      "centre": [
+        -0.4,
+        1.52,
+        24
+      ],
+      "directions": 508032,
+      "mean_energy": 0.17982,
+      "black_fraction": 0.00424
+    },
+    {
+      "region": "east",
+      "centre": [
+        34.4,
+        1.65,
+        -21.4
+      ],
+      "directions": 508032,
+      "mean_energy": 0.0451,
+      "black_fraction": 0.41464
+    },
+    {
+      "region": "field",
+      "centre": [
+        -1,
+        -1.1,
+        53
+      ],
+      "directions": 508032,
+      "mean_energy": 0.06003,
+      "black_fraction": 0.42363
+    },
+    {
+      "region": "tunnel",
+      "centre": [
+        0,
+        1.58,
+        7.5
+      ],
+      "directions": 508032,
+      "mean_energy": 0.11388,
+      "black_fraction": 0.00045
+    },
+    {
+      "region": "deck",
+      "centre": [
+        -5,
+        1.58,
+        32.0
+      ],
+      "directions": 508032,
+      "mean_energy": 0.03976,
+      "black_fraction": 0.42157
+    }
+  ],
+  "lobes": 6,
+  "encoding": "RGB 8 bit sqrt(L/4), no colour conversion",
+  "width": 2048,
+  "height": 1024,
+  "sha256": "125754299e74c4b11ba449c3a0dde1b669b11b420d1871e8c6794ab78c011ce3"
+}

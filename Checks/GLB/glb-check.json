@@ -1,0 +1,32 @@
+{
+  "sha256": "c28bcc52287d9cc12143033562657bed575bb38ddb786af2bbb02b1511c8f95d",
+  "bytes": 40792484,
+  "triangles": 675596,
+  "vertices": 1041506,
+  "meshes": 38,
+  "primitives": 379,
+  "materials": 62,
+  "images": 11,
+  "lights": 50,
+  "channels": 23,
+  "duration_s": 100.0,
+  "check_samples_per_channel": 24001,
+  "max_rotation_error_deg": 0.0029274266585000417,
+  "max_translation_error_m": 4.8338018599825006e-05,
+  "blender": "4.3.2",
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 1,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 1216x660.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ],
+    "truncated": false
+  }
+}

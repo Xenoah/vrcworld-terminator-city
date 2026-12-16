@@ -1,0 +1,10 @@
+{
+  "triangles": 23108,
+  "joints": 5,
+  "seconds": 48.0,
+  "lights": 6,
+  "intervals": 33,
+  "moving_clearance_mm": 88.93,
+  "slide_gap_mm": 0.3,
+  "sampled_contact_poses": 325
+}

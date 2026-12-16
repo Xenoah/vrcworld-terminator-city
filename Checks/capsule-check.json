@@ -1,0 +1,56 @@
+{
+  "scene": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+  "guide_evidence": "379ffb52da6791e5cc07fbe9c34897803baac443e635cc78a4f76c84857cac1c",
+  "sample_centers_per_pose": 11819,
+  "floor_contact_allowance_m": 0.025,
+  "separation_epsilon_m": 0.0001,
+  "controls": {
+    "between": "flagged",
+    "head": "flagged",
+    "low": "flagged",
+    "lateral": "flagged",
+    "over": "separated",
+    "under": "separated",
+    "side": "separated",
+    "moving_box": "flagged"
+  },
+  "static_meshes": 94,
+  "static_triangles": 614328,
+  "moving_envelopes": 43,
+  "body_tests": [
+    {
+      "radius_m": 0.29,
+      "head_m": 1.85,
+      "whole_steps": 11818,
+      "axis_box_excluded": 7253304020,
+      "core_box_distance_excluded": 6768388,
+      "face_normal_excluded": 55896,
+      "ambiguous": 0,
+      "moving_aabb_overlaps": 0,
+      "moving_minimum_gap_m": 1.48549
+    },
+    {
+      "radius_m": 0.35,
+      "head_m": 2.15,
+      "whole_steps": 11818,
+      "axis_box_excluded": 7250737055,
+      "core_box_distance_excluded": 9310773,
+      "face_normal_excluded": 80476,
+      "ambiguous": 0,
+      "moving_aabb_overlaps": 0,
+      "moving_minimum_gap_m": 1.42549
+    },
+    {
+      "radius_m": 0.45,
+      "head_m": 2.35,
+      "whole_steps": 11818,
+      "axis_box_excluded": 7247339140,
+      "core_box_distance_excluded": 12750485,
+      "face_normal_excluded": 38679,
+      "ambiguous": 0,
+      "moving_aabb_overlaps": 0,
+      "moving_minimum_gap_m": 1.32549
+    }
+  ],
+  "method": "A vertical capsule along each segment between successive interpolated grid heights. Core extends from 25 mm plus radius to height minus radius. Conservative world-axis bounds, core-box Euclidean distance, then projections on each triangle normal. Moving meshes use full-cycle swept boxes. Strict separation requires over 0.1 mm gap on an axis. No PhysX, jumping, arbitrary avatar extensions, runtime curve resampling or areas away from the route."
+}

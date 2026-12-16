@@ -1,0 +1,16 @@
+{
+  "shader_sha256": "e75838f05a3fb57903cd889cd8eeaee30cd150a354b849b059ff88710cf456b3",
+  "modules": {
+    "dxcModules": 80,
+    "dxvPassed": 80,
+    "glslangModules": 80,
+    "programPairs": {
+      "ForwardBase": 32,
+      "ShadowCaster": 8
+    },
+    "spirvValPassed": 80,
+    "stereoPairs": 20,
+    "uniqueWarnings": 0
+  },
+  "scope": "Unity 2022.3.22f1 headers, external toolchains"
+}

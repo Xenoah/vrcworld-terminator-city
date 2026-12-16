@@ -1,0 +1,104 @@
+{
+  "source_sha256": "b2e08d2499198b99668e641559b796bc9163b00b3f6bb9b0ca5ee1d66f2a4480",
+  "html_sha256": "728b98a62be7f416302595f22034ac982a0d9e5db15cc6375382a3ea22c288f1",
+  "browser": "156.0.8078.79",
+  "offline": true,
+  "width": 4096,
+  "height": 2048,
+  "drag": true,
+  "portrait": true,
+  "keyboard": true,
+  "toggle_toolbar": true,
+  "external_requests": 0,
+  "comparison": "Nearest texel sampled along independent 3D rays vs WebGL projected colors. Monoscopic only.",
+  "poses": [
+    {
+      "pose": "north",
+      "heading_deg": 0,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99347,
+      "sha_canvas": "01fc46f96ff74c04b428ebea316f7928e52ba76e7602a74753cd44c06c0c965b"
+    },
+    {
+      "pose": "east",
+      "heading_deg": 90,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99237,
+      "sha_canvas": "005daa32bda12e1181543060c0322e8fa8f6e7627abb9473715a3071f071fbb1"
+    },
+    {
+      "pose": "south",
+      "heading_deg": 180,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99412,
+      "sha_canvas": "09783f018679b840b179514d3df2682b82e1592b030a23eb9b1546097b61ff72"
+    },
+    {
+      "pose": "west",
+      "heading_deg": 270,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99335,
+      "sha_canvas": "492f3331be5cafff86a98d436b14dd2d31a05de8bbccd977cd7a11b7bb8af407"
+    },
+    {
+      "pose": "ceiling",
+      "heading_deg": 270,
+      "pitch_deg": 40,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.9974,
+      "sha_canvas": "99d44709915616453b70765737867f83b5b22d3a37f7796012ed5942d2af5b91"
+    },
+    {
+      "pose": "zoom",
+      "heading_deg": 270,
+      "pitch_deg": 40,
+      "vfov_deg": 51.66666666666667,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99837,
+      "sha_canvas": "08d63ec41d5bb6d246294c309eec20e9aa81a1887494671d6a1eec1ffeb764f4"
+    },
+    {
+      "pose": "reset",
+      "heading_deg": 0,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 960,
+      "height": 540,
+      "samples": 4263,
+      "rgb_correlation": 0.99347,
+      "sha_canvas": "01fc46f96ff74c04b428ebea316f7928e52ba76e7602a74753cd44c06c0c965b"
+    },
+    {
+      "pose": "portrait",
+      "heading_deg": 0,
+      "pitch_deg": 0,
+      "vfov_deg": 62,
+      "width": 390,
+      "height": 840,
+      "samples": 2660,
+      "rgb_correlation": 0.99439,
+      "sha_canvas": "f8ec847ced6374e27aba780ba3f38a611fc9907d42f3471797fc3945f8bea5b6"
+    }
+  ]
+}

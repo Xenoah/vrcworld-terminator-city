@@ -1,0 +1,13 @@
+{
+  "scene_sha256": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+  "rejected_cases": [
+    "camera type",
+    "missing manager",
+    "duplicate file ID",
+    "spawn type",
+    "already linked",
+    "respawn height",
+    "bad descriptor GUID"
+  ],
+  "accepted_respawn_height": -11
+}

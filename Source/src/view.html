@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Terminator City ・ 月面都市</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020609;color:#eaf5fa;font:14px system-ui,sans-serif;overflow:hidden;user-select:none}canvas{touch-action:none;display:block;cursor:grab}canvas:active{cursor:grabbing}
+#loader{position:absolute;inset:0;display:grid;place-items:center;letter-spacing:.16em;background:#090e14;z-index:4}
+#hud{position:absolute;inset:0;pointer-events:none;transition:opacity .35s}
+.hidden{opacity:0}#hud::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,13,18,.86),transparent 19%)}.foot{position:absolute;bottom:4vh;left:4vw;display:flex;gap:.5em;flex-direction:column}
+b{font:600 14px ui-monospace,monospace;letter-spacing:.16em;color:#beeaf3}
+#nav{position:absolute;right:3vw;top:3vh;display:flex;gap:6px;opacity:.53}#nav:hover{opacity:1}button{touch-action:manipulation;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff75;background:#12243599;color:white;cursor:pointer;font:20px monospace}
+@media(max-width:600px){.foot{width:85vw;font-size:12px}}
+body.touring #keys{display:none}body.touring .foot::after{content:"T で徒歩に戻る　Space で一時停止";font-size:13px}
+body.touring #tour{border-color:#9ff6fa;color:#9ff6fa}
+#stick{display:none;touch-action:none;user-select:none;position:absolute;left:max(24px,env(safe-area-inset-left));bottom:max(30px,env(safe-area-inset-bottom));width:108px;height:108px;border:1px solid #e9faff59;border-radius:50%;background:#05111cb8}
+#stick span{position:absolute;width:48px;height:48px;border-radius:50%;top:30px;left:30px;border:1px solid #b1eaf7aa;background:#bce5f044;pointer-events:none}
+#touchkeys{display:none}
+@media (pointer:coarse){
+  body:not(.touring) #stick{display:block}
+  body:not(.touring) #keys{display:none}
+  body:not(.touring) #touchkeys{display:block}
+  .foot{bottom:calc(162px + env(safe-area-inset-bottom));text-shadow:1px 1px 3px #000}
+  body.touring .foot{bottom:6vh}
+  body.touring .foot::after{content:"■ で徒歩に戻る"}
+  button{width:44px;height:44px}
+}
+</style>
+<div id="stage"></div><div id="loader">TERMINATOR CITY　/　構築中</div>
+<div id="hud"><div class="foot"><b id="status"></b><div id="keys">ドラッグで見回す　WASD で歩く　［ ］または右上の矢印で移動　T でツアー　Space で一時停止</div><div id="touchkeys">左下で歩く　スワイプで視線　▶ で見学ツアー</div></div></div>
+<div id="stick" aria-label="移動スティック"><span></span></div>
+<div id="nav"><button id="tour" aria-label="54秒の見学ツアーを再生・終了" aria-pressed="false" title="T　ツアーを再生・終了">▶</button><button id="prev" aria-label="前の地点">‹</button><button id="next" aria-label="次の地点">›</button><button id="help" aria-label="操作案内">?</button></div>
+<script>window.INPUT=DATA_REPLACE;</script><script>JS_REPLACE</script></html>

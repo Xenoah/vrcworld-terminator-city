@@ -1,0 +1,655 @@
+{
+  "scene_sha256": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+  "description": "Native mesh bounds expanded through all translation Bezier hulls and pivot arc extrema. Clearance to upright cylinders on the connected 5 cm grid. Zero is inconclusive. No jump, IK, continuous player movement or runtime resampling test.",
+  "envelope_corner_checks_60hz": 1324184,
+  "animated_pivots": 23,
+  "moving_meshes": 43,
+  "mesh_cylinder_pairs": 54294423,
+  "cases": [
+    {
+      "radius_m": 0.29,
+      "height_m": 1.85,
+      "grid_samples": 438891,
+      "min_m": 0.0174,
+      "channels": {
+        "Communications_48s/Azimuth": {
+          "lower_bound_m": 14.2378,
+          "closest_box": "TC_0040_alloy",
+          "sample_unity_x_y_z": [
+            30.55,
+            -0.0,
+            21.0
+          ]
+        },
+        "Communications_48s/Azimuth/Elevation": {
+          "lower_bound_m": 10.796,
+          "closest_box": "TC_0042_alloy",
+          "sample_unity_x_y_z": [
+            30.55,
+            -0.0,
+            20.55
+          ]
+        },
+        "Rover_100s/Kestrel_06": {
+          "lower_bound_m": 2.806,
+          "closest_box": "TC_0046_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            12.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation": {
+          "lower_bound_m": 2.0422,
+          "closest_box": "TC_0053_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            13.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach": {
+          "lower_bound_m": 1.1095,
+          "closest_box": "TC_0054_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            13.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach/Level": {
+          "lower_bound_m": 1.0466,
+          "closest_box": "TC_0056_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            13.6
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_01": {
+          "lower_bound_m": 7.4512,
+          "closest_box": "TC_0058_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_02": {
+          "lower_bound_m": 5.2167,
+          "closest_box": "TC_0059_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_03": {
+          "lower_bound_m": 3.0285,
+          "closest_box": "TC_0060_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_04": {
+          "lower_bound_m": 6.8106,
+          "closest_box": "TC_0061_alloy",
+          "sample_unity_x_y_z": [
+            30.55,
+            -0.0,
+            20.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_05": {
+          "lower_bound_m": 5.2167,
+          "closest_box": "TC_0062_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            15.05
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_06": {
+          "lower_bound_m": 3.0285,
+          "closest_box": "TC_0063_alloy",
+          "sample_unity_x_y_z": [
+            33.35,
+            0.0,
+            15.05
+          ]
+        },
+        "Station_12s/Flow E2 -1": {
+          "lower_bound_m": 0.1254,
+          "closest_box": "TC_0070_flat",
+          "sample_unity_x_y_z": [
+            -1.7,
+            0.0,
+            -25.1
+          ]
+        },
+        "Station_12s/Flow T1 -1": {
+          "lower_bound_m": 0.1254,
+          "closest_box": "TC_0071_flat",
+          "sample_unity_x_y_z": [
+            -1.7,
+            0.0,
+            -9.1
+          ]
+        },
+        "Station_12s/Flow T1 1": {
+          "lower_bound_m": 0.1254,
+          "closest_box": "TC_0072_flat",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -9.1
+          ]
+        },
+        "Quarters_12s/HAB_GrowthHistory": {
+          "lower_bound_m": 0.0235,
+          "closest_box": "TC_0084_flat",
+          "sample_unity_x_y_z": [
+            2.7,
+            0.0,
+            -20.35
+          ]
+        },
+        "Quarters_23s/HAB_SpectralCarriage0": {
+          "lower_bound_m": 0.0174,
+          "closest_box": "TC_0086_flat",
+          "sample_unity_x_y_z": [
+            4.4,
+            0.0,
+            -14.3
+          ]
+        },
+        "Quarters_24s/HAB_SpectralCarriage1": {
+          "lower_bound_m": 0.0174,
+          "closest_box": "TC_0088_flat",
+          "sample_unity_x_y_z": [
+            4.4,
+            0.0,
+            -19.45
+          ]
+        },
+        "Freight_48s/Lock Direction": {
+          "lower_bound_m": 0.3974,
+          "closest_box": "TC_0093_flat",
+          "sample_unity_x_y_z": [
+            1.8,
+            0.0,
+            -24.05
+          ]
+        },
+        "Freight_48s/Lock GateA": {
+          "lower_bound_m": 0.713,
+          "closest_box": "TC_0096_glyph",
+          "sample_unity_x_y_z": [
+            1.8,
+            0.0,
+            -23.2
+          ]
+        },
+        "Freight_48s/Lock GateB": {
+          "lower_bound_m": 0.713,
+          "closest_box": "TC_0099_glyph",
+          "sample_unity_x_y_z": [
+            1.8,
+            0.0,
+            -24.95
+          ]
+        },
+        "Freight_48s/Lock Pressure": {
+          "lower_bound_m": 0.6909,
+          "closest_box": "TC_0100_alloy",
+          "sample_unity_x_y_z": [
+            1.8,
+            0.0,
+            -24.15
+          ]
+        },
+        "Freight_48s/Lock Sled": {
+          "lower_bound_m": 0.4655,
+          "closest_box": "TC_0103_flat",
+          "sample_unity_x_y_z": [
+            1.8,
+            0.0,
+            -25.95
+          ]
+        }
+      }
+    },
+    {
+      "radius_m": 0.35,
+      "height_m": 2.15,
+      "grid_samples": 423116,
+      "min_m": 0.0135,
+      "channels": {
+        "Communications_48s/Azimuth": {
+          "lower_bound_m": 14.2778,
+          "closest_box": "TC_0040_alloy",
+          "sample_unity_x_y_z": [
+            30.65,
+            -0.0,
+            21.0
+          ]
+        },
+        "Communications_48s/Azimuth/Elevation": {
+          "lower_bound_m": 10.836,
+          "closest_box": "TC_0042_alloy",
+          "sample_unity_x_y_z": [
+            30.65,
+            -0.0,
+            20.65
+          ]
+        },
+        "Rover_100s/Kestrel_06": {
+          "lower_bound_m": 2.846,
+          "closest_box": "TC_0046_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            12.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation": {
+          "lower_bound_m": 2.0816,
+          "closest_box": "TC_0053_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            13.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach": {
+          "lower_bound_m": 1.1495,
+          "closest_box": "TC_0054_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            13.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach/Level": {
+          "lower_bound_m": 1.0858,
+          "closest_box": "TC_0056_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            13.6
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_01": {
+          "lower_bound_m": 7.4908,
+          "closest_box": "TC_0058_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_02": {
+          "lower_bound_m": 5.256,
+          "closest_box": "TC_0059_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_03": {
+          "lower_bound_m": 3.0663,
+          "closest_box": "TC_0060_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_04": {
+          "lower_bound_m": 6.8911,
+          "closest_box": "TC_0061_alloy",
+          "sample_unity_x_y_z": [
+            30.65,
+            -0.0,
+            20.65
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_05": {
+          "lower_bound_m": 5.256,
+          "closest_box": "TC_0062_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            15.05
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_06": {
+          "lower_bound_m": 3.0663,
+          "closest_box": "TC_0063_alloy",
+          "sample_unity_x_y_z": [
+            33.45,
+            0.0,
+            15.05
+          ]
+        },
+        "Station_12s/Flow E2 -1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0070_flat",
+          "sample_unity_x_y_z": [
+            -1.65,
+            0.0,
+            -25.1
+          ]
+        },
+        "Station_12s/Flow T1 -1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0071_flat",
+          "sample_unity_x_y_z": [
+            -1.65,
+            0.0,
+            -9.1
+          ]
+        },
+        "Station_12s/Flow T1 1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0072_flat",
+          "sample_unity_x_y_z": [
+            1.65,
+            0.0,
+            -9.1
+          ]
+        },
+        "Quarters_12s/HAB_GrowthHistory": {
+          "lower_bound_m": 0.0135,
+          "closest_box": "TC_0084_flat",
+          "sample_unity_x_y_z": [
+            2.7,
+            0.0,
+            -20.3
+          ]
+        },
+        "Quarters_23s/HAB_SpectralCarriage0": {
+          "lower_bound_m": 0.0574,
+          "closest_box": "TC_0086_flat",
+          "sample_unity_x_y_z": [
+            4.3,
+            0.0,
+            -14.3
+          ]
+        },
+        "Quarters_24s/HAB_SpectralCarriage1": {
+          "lower_bound_m": 0.0574,
+          "closest_box": "TC_0088_flat",
+          "sample_unity_x_y_z": [
+            4.3,
+            0.0,
+            -19.45
+          ]
+        },
+        "Freight_48s/Lock Direction": {
+          "lower_bound_m": 0.4374,
+          "closest_box": "TC_0093_flat",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -24.05
+          ]
+        },
+        "Freight_48s/Lock GateA": {
+          "lower_bound_m": 0.753,
+          "closest_box": "TC_0096_glyph",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -23.2
+          ]
+        },
+        "Freight_48s/Lock GateB": {
+          "lower_bound_m": 0.753,
+          "closest_box": "TC_0099_glyph",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -24.95
+          ]
+        },
+        "Freight_48s/Lock Pressure": {
+          "lower_bound_m": 0.5147,
+          "closest_box": "TC_0101_flat",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -24.0
+          ]
+        },
+        "Freight_48s/Lock Sled": {
+          "lower_bound_m": 0.5055,
+          "closest_box": "TC_0103_flat",
+          "sample_unity_x_y_z": [
+            1.7,
+            0.0,
+            -25.95
+          ]
+        }
+      }
+    },
+    {
+      "radius_m": 0.45,
+      "height_m": 2.35,
+      "grid_samples": 400654,
+      "min_m": 0.0135,
+      "channels": {
+        "Communications_48s/Azimuth": {
+          "lower_bound_m": 14.2778,
+          "closest_box": "TC_0040_alloy",
+          "sample_unity_x_y_z": [
+            30.75,
+            -0.0,
+            21.0
+          ]
+        },
+        "Communications_48s/Azimuth/Elevation": {
+          "lower_bound_m": 10.836,
+          "closest_box": "TC_0042_alloy",
+          "sample_unity_x_y_z": [
+            30.75,
+            -0.0,
+            20.75
+          ]
+        },
+        "Rover_100s/Kestrel_06": {
+          "lower_bound_m": 2.846,
+          "closest_box": "TC_0046_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            12.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation": {
+          "lower_bound_m": 2.0816,
+          "closest_box": "TC_0053_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            13.5
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach": {
+          "lower_bound_m": 1.1495,
+          "closest_box": "TC_0054_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            13.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Elevation/Reach/Level": {
+          "lower_bound_m": 1.0858,
+          "closest_box": "TC_0056_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            13.6
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_01": {
+          "lower_bound_m": 7.4908,
+          "closest_box": "TC_0058_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_02": {
+          "lower_bound_m": 5.256,
+          "closest_box": "TC_0059_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_03": {
+          "lower_bound_m": 3.0663,
+          "closest_box": "TC_0060_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            12.55
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_04": {
+          "lower_bound_m": 6.9321,
+          "closest_box": "TC_0061_alloy",
+          "sample_unity_x_y_z": [
+            30.75,
+            -0.0,
+            20.75
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_05": {
+          "lower_bound_m": 5.256,
+          "closest_box": "TC_0062_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            15.05
+          ]
+        },
+        "Rover_100s/Kestrel_06/Hub_06": {
+          "lower_bound_m": 3.0663,
+          "closest_box": "TC_0063_alloy",
+          "sample_unity_x_y_z": [
+            33.55,
+            0.0,
+            15.05
+          ]
+        },
+        "Station_12s/Flow E2 -1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0070_flat",
+          "sample_unity_x_y_z": [
+            -1.55,
+            0.0,
+            -25.1
+          ]
+        },
+        "Station_12s/Flow T1 -1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0071_flat",
+          "sample_unity_x_y_z": [
+            -1.55,
+            0.0,
+            -9.1
+          ]
+        },
+        "Station_12s/Flow T1 1": {
+          "lower_bound_m": 0.1154,
+          "closest_box": "TC_0072_flat",
+          "sample_unity_x_y_z": [
+            1.55,
+            0.0,
+            -9.1
+          ]
+        },
+        "Quarters_12s/HAB_GrowthHistory": {
+          "lower_bound_m": 0.0135,
+          "closest_box": "TC_0084_flat",
+          "sample_unity_x_y_z": [
+            2.7,
+            0.0,
+            -20.2
+          ]
+        },
+        "Quarters_23s/HAB_SpectralCarriage0": {
+          "lower_bound_m": 0.0574,
+          "closest_box": "TC_0086_flat",
+          "sample_unity_x_y_z": [
+            4.2,
+            0.0,
+            -14.3
+          ]
+        },
+        "Quarters_24s/HAB_SpectralCarriage1": {
+          "lower_bound_m": 0.0574,
+          "closest_box": "TC_0088_flat",
+          "sample_unity_x_y_z": [
+            4.2,
+            0.0,
+            -19.45
+          ]
+        },
+        "Freight_48s/Lock Direction": {
+          "lower_bound_m": 0.4374,
+          "closest_box": "TC_0093_flat",
+          "sample_unity_x_y_z": [
+            1.6,
+            0.0,
+            -24.05
+          ]
+        },
+        "Freight_48s/Lock GateA": {
+          "lower_bound_m": 0.753,
+          "closest_box": "TC_0096_glyph",
+          "sample_unity_x_y_z": [
+            1.6,
+            0.0,
+            -23.2
+          ]
+        },
+        "Freight_48s/Lock GateB": {
+          "lower_bound_m": 0.753,
+          "closest_box": "TC_0099_glyph",
+          "sample_unity_x_y_z": [
+            1.6,
+            0.0,
+            -24.95
+          ]
+        },
+        "Freight_48s/Lock Pressure": {
+          "lower_bound_m": 0.4436,
+          "closest_box": "TC_0101_flat",
+          "sample_unity_x_y_z": [
+            1.6,
+            0.0,
+            -24.0
+          ]
+        },
+        "Freight_48s/Lock Sled": {
+          "lower_bound_m": 0.5055,
+          "closest_box": "TC_0103_flat",
+          "sample_unity_x_y_z": [
+            1.6,
+            0.0,
+            -25.95
+          ]
+        }
+      }
+    }
+  ]
+}

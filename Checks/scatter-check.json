@@ -1,0 +1,13 @@
+{
+  "basis": "deterministic cosine-weighted hemisphere",
+  "samples": 96,
+  "directions": 83418528,
+  "unique_samples": 868943,
+  "vertices": 892336,
+  "mean_indirect_no_bounce": 0.098775,
+  "mean_irradiance_received": 0.048068,
+  "mean_indirect_after_bounce": 0.092677,
+  "saturated_channels": 2621,
+  "input_sha256": "298887f5d8467ba03975e0f8ef26a048f0275a80212095d4b1b76e525c45a498",
+  "output_sha256": "9ba229f30e3a82eb095b319977255dd079c3435a84b5798c58d1cddee7153cc2"
+}

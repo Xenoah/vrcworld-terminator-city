@@ -1,0 +1,19 @@
+{
+  "stage": "source",
+  "samples": 24001,
+  "triangles": 44002,
+  "channels": 10,
+  "loop_s": 100,
+  "range_x_m": [
+    -27.0,
+    27.0
+  ],
+  "max_speed_mps": 1.5,
+  "max_wheel_slip_m": 1.4210854715202004e-14,
+  "max_tip_tilt_deg": 5.3290705182007514e-14,
+  "min_tip_clearance_m": 0.33773,
+  "tread_contact_mm": [
+    -3.4227,
+    -0.0084
+  ]
+}

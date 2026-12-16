@@ -1,0 +1,34 @@
+{
+  "sha256": "533a1335170abc283f466b6d84a84a2470df8cb1d840d86097ca5a2b29d37d78",
+  "width": 1280,
+  "height": 720,
+  "frames": 1296,
+  "fps": 24,
+  "source": "WebGL 2, direct canvas readback, no HUD or post-processing",
+  "playback_s": 54,
+  "cut_s": [
+    0,
+    6,
+    10,
+    15,
+    19,
+    23,
+    28,
+    35,
+    39,
+    43,
+    47,
+    54
+  ],
+  "video_stream": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24/1",
+    "duration": "54.000000",
+    "nb_read_frames": "1296"
+  },
+  "mp4_sha256": "b394989e6c4555ae12280746986ea5593a4885e41136c4356c0fc660a880a84d",
+  "bytes": 59464597
+}

@@ -1,0 +1,64 @@
+{
+  "application": "4.3.2",
+  "file": "Kestrel_Final.blend",
+  "source_sha256": "1f52cebf9c2e38cc0c9422f152859af7b2ce9fa3707e73202947b32d0659d74a",
+  "model": {
+    "triangles": 44002,
+    "MESH": 128,
+    "CURVE": 16,
+    "actions": 10,
+    "attached_point_lamps": 1
+  },
+  "glass_only_rays": {
+    "hatch1": [
+      "glass"
+    ],
+    "quarter1": [
+      "glass"
+    ],
+    "side1": [
+      "glass"
+    ],
+    "front1": [
+      "glass"
+    ],
+    "hatch-1": [
+      "glass"
+    ],
+    "quarter-1": [
+      "glass"
+    ],
+    "side-1": [
+      "glass"
+    ],
+    "front-1": [
+      "glass"
+    ]
+  },
+  "observed": {
+    "0": {
+      "x": -5.0,
+      "wrist_y": -1.4960525035858154
+    },
+    "10": {
+      "x": 10.0,
+      "wrist_y": -1.4960525035858154
+    },
+    "26.6": {
+      "x": 27.0,
+      "wrist_y": -1.96293306350708
+    },
+    "50": {
+      "x": 5.0,
+      "wrist_y": -1.4960525035858154
+    },
+    "76.6": {
+      "x": -27.0,
+      "wrist_y": -1.96293306350708
+    },
+    "100": {
+      "x": -5.0,
+      "wrist_y": -1.4960525035858154
+    }
+  }
+}

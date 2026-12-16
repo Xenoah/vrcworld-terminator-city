@@ -1,0 +1,9 @@
+{
+  "source": "TC_21_360.png",
+  "projection": "equirectangular",
+  "eyes": 1,
+  "width": 4096,
+  "height": 2048,
+  "source_sha256": "b2e08d2499198b99668e641559b796bc9163b00b3f6bb9b0ca5ee1d66f2a4480",
+  "html_sha256": "728b98a62be7f416302595f22034ac982a0d9e5db15cc6375382a3ea22c288f1"
+}

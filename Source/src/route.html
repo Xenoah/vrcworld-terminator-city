@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Terminator City ｜ 月面都市ガイド</title>
+<style>
+:root{--base:#111a20;--ink:#e5edf0;--sky:#a5bac5;--line:#31434c;--accent:#f6ae68;--ice:#a2e7e7;--mono:ui-monospace,'Consolas','Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1350px;background:#0b1217;color:var(--ink);font:15px/1.7 system-ui,'Yu Gothic UI',sans-serif;overflow-wrap:anywhere}
+header,main,footer{margin-inline:clamp(16px,4vw,64px)}
+header,header>div,nav,.top,.notes,.scroll,.pager,.readout{display:flex;align-items:center}
+header{justify-content:space-between;gap:16px;padding:28px 0 23px;border-bottom:1px solid var(--line)}
+header>div{gap:16px}
+small,.code,.top,.readout,.scroll,.number{font:600 13px var(--mono);letter-spacing:.08em}
+small{display:block;color:var(--accent);font-size:12px}
+h1,h2,p{margin:0}
+h1{line-height:1.1;font-size:clamp(26px,3.2vw,42px);font-weight:650;letter-spacing:-.035em}
+h2{font-size:clamp(22px,2.5vw,32px);font-weight:600}
+.logo{width:68px;height:68px}
+nav{gap:12px}
+a{color:var(--ice);text-underline-offset:5px;cursor:pointer}
+nav a{display:flex;align-items:center;border:1px solid #4e626c;padding:10px 18px;min-height:48px;color:var(--ink);font-weight:600;text-decoration:none;gap:12px}
+nav a:first-child{background:var(--ice);color:#092026;border-color:transparent}
+nav a:hover{background:#e5f8f8;color:#112529}
+main{display:grid;grid-template-columns:minmax(320px,.76fr) minmax(0,1.46fr);gap:clamp(24px,3.2vw,55px);padding-top:24px}
+.top{justify-content:space-between;gap:10px;padding-bottom:15px;font-size:13px;color:var(--sky)}
+.top strong{font-family:system-ui,sans-serif;color:var(--ink);font-size:15px}
+#chart{background:#101b22;border:1px solid var(--line);display:block;width:100%;max-height:80vh}
+#chart text{font:600 22px var(--mono);fill:var(--sky);letter-spacing:.02em}
+#chart g[role]{cursor:pointer;outline:none}
+#chart g[role] .ring{stroke:#90aeb7;stroke-width:2;fill:#122733}
+#chart g[role] .anchor{fill:var(--ice)}
+#chart g[role] path{stroke:#8bbbc7;stroke-width:2}
+#chart g[role] text{fill:#deeff5;font-size:23px}
+#chart g[role]:is(:hover,:focus-visible) .ring{stroke:white;stroke-width:5}
+#chart g[role][aria-pressed=true] .ring{fill:var(--accent);stroke:var(--accent)}
+#chart g[role][aria-pressed=true] text{fill:#211607}
+#chart g[role][aria-pressed=true] path{stroke:var(--accent);stroke-width:3}
+#chart g[role][aria-pressed=true] .anchor{fill:white}
+#chart polyline{fill:none;stroke:#ffc382;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.notes{gap:20px;font-size:13px;color:var(--sky);padding-top:12px}
+.notes i{display:inline-block;height:10px;width:18px;background:#386373;margin-right:8px}
+.notes span:nth-child(2) i{background:var(--accent);height:3px;vertical-align:middle}
+.readout{justify-content:space-between;gap:12px;padding-bottom:17px;line-height:20px;color:var(--ice)}
+#photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--base)}
+.image{display:block;position:relative}
+.image span{position:absolute;bottom:12px;right:12px;border:1px solid #fff5;padding:3px 8px;background:#091013c9;color:var(--ink);font-size:12px}
+.pager{justify-content:space-between;gap:12px;margin:18px 0 7px}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid #5a707c;height:44px;min-width:44px;cursor:pointer}
+button:hover{color:#fff;border-color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.scroll{gap:11px}
+.scroll button{font-size:20px}
+code,.code{font-family:var(--mono);color:var(--ice);letter-spacing:.01em}
+#caption{font-size:clamp(15px,1.35vw,18px);min-height:3.5em}
+.helper{border-top:1px solid var(--line);color:var(--sky);font-size:14px;margin-top:18px;padding-top:16px}
+footer{margin-top:28px;margin-bottom:36px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:35px;color:var(--sky);font-size:14px}
+h3{color:var(--ink);font-size:16px;margin:0 0 8px}footer p+p{margin-top:8px}
+@media(max-width:920px){header{flex-wrap:wrap}header>div{gap:10px}.logo{width:46px;height:46px}nav a{font-size:14px;padding:8px 14px}#caption{min-height:5.3em}.readout,.scroll{font-size:12px;gap:6px}}
+@media(max-width:780px){main,footer{grid-template-columns:1fr}main{padding-top:15px}section{grid-row:1}.scroll button{height:42px;min-width:42px}.readout{padding-bottom:11px}.helper{margin-top:8px;padding-top:9px}.pager{margin-top:12px}header{padding:19px 0 15px}nav{width:100%}nav a{flex:1;justify-content:center;gap:6px;padding-inline:4px}#chart{max-height:none}.notes{justify-content:space-between}.logo{width:52px;height:52px}h1{font-size:31px}#caption{min-height:5.3em}.scroll{gap:7px}.top,.notes{letter-spacing:0}}
+@media(max-width:420px){.readout{font-size:10px}.scroll .code{display:none}nav a{font-size:13px}.top{font-size:12px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+<div>
+<svg class="logo" viewBox="0 0 68 68" aria-hidden="true">
+<circle cx="34" cy="34" r="28" fill="none" stroke="#90b7be" stroke-width="1.5"/>
+<path d="M34 6a28 28 0 0 0 0 56C15 52 15 16 34 6" fill="#f6ae68"/>
+<path d="M2 46L66 22M2 51L66 27" fill="none" stroke="#b7e8ed" stroke-width="1.8"/>
+<circle cx="48" cy="18" r="3.5" fill="#b7e8ed"/></svg>
+<div><small>LUNAR WALK　/　月面都市</small><h1>Terminator City</h1></div>
+</div>
+<nav aria-label="プレビュー">
+<a id="walk" href="Preview/TerminatorCity.html">展望回廊から歩く <span>→</span></a>
+<a id="film" href="Preview/TerminatorCity_Tour.mp4">▶　54秒で見る</a>
+</nav>
+</header>
+<main>
+<aside>
+<div class="top"><strong>見学マップ</strong><span>FULL_LENGTH m　/　13地点</span></div>
+<svg id="chart" viewBox="-240 -332 680 927" aria-label="北が上の月面都市見学マップ。地点番号を選ぶと写真と説明が切り替わります。">
+<defs><pattern id="marks" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+<path d="M0 100V0H100" fill="none" stroke="#203540" stroke-width="2"/><path d="M0 8V0H8" fill="none" stroke="#3b5e6a" stroke-width="3"/>
+</pattern></defs>
+<rect x="-240" y="-332" width="680" height="927" fill="url(#marks)"/>
+<path d="M-182 -286l13 40-13-8-13 8z" fill="#a2e7e7"/><text x="-182" y="-214" text-anchor="middle">N</text>
+<g fill="none" stroke="#405560" stroke-width="2"><path d="M-231 -140H307" stroke-dasharray="7 9"/><circle cx="130" cy="-240" r="43"/><path d="M82 -240H178M130 -288V-192"/></g>
+<text x="-210" y="-157">KESTREL 06</text><text x="-4" y="-232">DS-04</text>
+<path d="FLOOR_PATH" fill="#386373" transform="scale(.1)" shape-rendering="crispEdges"/>
+<polyline points="ROUTE_PATH"/>
+<path d="M198 530H298M198 521V539M298 521V539" fill="none" stroke="#a5bac5" stroke-width="3"/>
+<text x="316" y="537">10 m</text>
+<g id="stops"></g>
+</svg>
+<div class="notes"><span><i></i>歩行範囲（半径29cm）</span><span><i></i>推奨ルート</span></div>
+</aside>
+<section aria-label="見学地点">
+<div class="readout"><span id="code"></span><span id="meter"></span></div>
+<a id="picture" class="image" href="Views/shot0.png"><img width="1600" height="900" style="height:auto" id="photo" src="Views/shot0.png" alt="展望回廊からの風景"><span>画像を開く ↗</span></a>
+<div class="pager"><h2 id="name" aria-live="polite">展望回廊</h2>
+<div class="scroll"><button id="back" aria-label="順路を戻る">←</button><span id="step" class="code"></span><button id="next" aria-label="順路を進む">→</button></div></div>
+<p id="caption"></p>
+<p class="helper">地図の番号を選ぶと、その場所の実画面が開きます。左右キーで見学順に進めます。歩行版は展望回廊から始まり、右上の矢印で番号順に移動できます。</p>
+<noscript>地図の地点選択には JavaScript が必要です。動画とフォルダー内の画像はそのまま開けます。</noscript>
+</section>
+</main>
+<footer>
+<div><h3>ブラウザーで歩く</h3>
+<p>WASD で歩き、ドラッグで見回します。T でツアー、Space で一時停止、H で操作案内を表示します。地点の切り替えは右上の矢印です。タッチ操作では左下の丸いスティックを使います。</p>
+<p><a href="Preview/Observatory360.html">展望回廊を360°見渡す</a> では Blender の静止画を回転できます。表示には WebGL 2 を使用します。画面が開かないときは <a href="README.ja.md">README</a> のローカル表示手順をご覧ください。</p></div>
+<div><h3>Blender と VRChat</h3><p><a href="Cycles/index.html">Blender で描いた月面都市の写真を見る</a></p><p><a href="Blender/TerminatorCity.blend">Blender 4.3.2 の原本</a>は Space で動かせます。PC 版は Creator Companion の新規 World へ <a href="TerminatorCity.unitypackage">Unity パッケージ</a>を読み込み、<code>Assets/TerminatorCity/TerminatorCity.unity</code> を開いてください。</p>
+<p>Unity と VRChat での実行は未確認です。<a href="SDK-checks.ja.md">導入と実機確認</a></p></div>
+</footer>
+<script>
+const stops=STOPS_DATA;
+const $=id=>document.getElementById(id);
+const nn=n=>String(n).padStart(2,'0');
+const SVG='http://www.w3.org/2000/svg';
+function draw(parent,kind,attrs,txt){
+ const el=document.createElementNS(SVG,kind);
+ for(const key in attrs)el.setAttribute(key,String(attrs[key]));
+ if(txt)el.textContent=txt;
+ parent.append(el);
+ return el;
+}
+let k=0;
+function select(index){
+ k=(index+stops.length)%stops.length;
+ let q=stops[k];
+ $('photo').src=$('picture').href='Views/shot'+(q.n-1)+'.png';
+ $('photo').alt=q.title+'からの風景';
+ $('step').textContent='順路 '+(k+1)+' / '+stops.length;
+ $('code').textContent=nn(q.n)+'  /  '+q.id;
+ $('meter').textContent=k===0?'START':'START + '+q.distance.toFixed(1)+' m';
+ $('name').textContent=q.title;
+ $('caption').textContent=q.text;
+ buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===k)));
+}
+const buttons=stops.map((q,i)=>{
+ const x=q.label[0]*10,y=q.label[1]*10;
+ const a=q.anchor[0]*10,b=q.anchor[1]*10;
+ const g=draw($('stops'),'g',{role:'button',tabindex:0,'aria-label':nn(q.n)+' '+q.title,'data-no':q.n});
+ draw(g,'path',{d:'M'+x+' '+y+'L'+a+' '+b});
+ draw(g,'circle',{cx:a,cy:b,r:5,class:'anchor'});
+ draw(g,'circle',{cx:x,cy:y,r:38,fill:'transparent'});
+ draw(g,'circle',{cx:x,cy:y,r:28,class:'ring'});
+ draw(g,'text',{x,y:y+8,'text-anchor':'middle'},nn(q.n));
+ g.addEventListener('click',()=>{
+   select(i);
+   if(matchMedia('(max-width:780px)').matches)document.querySelector('section').scrollIntoView({block:'start'});
+ });
+ g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(i)}});
+ return g;
+});
+$('back').onclick=()=>select(k-1);
+$('next').onclick=()=>select(k+1);
+addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    select(k+(e.key==='ArrowLeft'?-1:1));
+    if(buttons.includes(document.activeElement))buttons[k].focus({preventScroll:true});
+ }
+});
+select(0);
+</script>
+</body>
+</html>

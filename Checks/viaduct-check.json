@@ -1,0 +1,13 @@
+{
+  "module": "viaduct",
+  "station": true,
+  "triangles": 29132,
+  "floor_boxes": 4,
+  "guard_boxes": 12,
+  "guard_height_m": 3.85,
+  "route_samples": 6407,
+  "max_sample_spacing_m": 0.05,
+  "minimum_clear_radius_m": 0.5505,
+  "tested_height_m": 2.25,
+  "minimum_rover_zone_mesh_x_m": 32.8155
+}

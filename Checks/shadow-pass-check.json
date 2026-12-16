@@ -1,0 +1,91 @@
+{
+  "device": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "scene": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+  "shader": "e75838f05a3fb57903cd889cd8eeaee30cd150a354b849b059ff88710cf456b3",
+  "script": "143117ce9fc2523025a47a1960ae12e50b9a90b0d88037a3065f4ff8e994d44f",
+  "width": 1280,
+  "height": 720,
+  "depth_width": 4096,
+  "depth_height": 2048,
+  "casters": 105,
+  "observations": [
+    {
+      "t": 0.0,
+      "depth": {
+        "samples": 131072,
+        "front_triangles": 250862,
+        "faces_cast": 488385,
+        "mutual_hits": 71943,
+        "mutual_misses": 59129,
+        "coverage_agreement": 1.0,
+        "median_distance_error_mm": 0.007629,
+        "within_1mm": 0.9999027
+      },
+      "darker_pixels_over_10": 49070,
+      "brighter_pixels_over_10": 0,
+      "changed_shadow_texels_vs_start_over_10mm": 0,
+      "image": "direct_0000.png",
+      "sha256": "3a6f33ecf3f79e1c921a20f1e148f8358306a10763b1f39817ed8f2d40575e84"
+    },
+    {
+      "t": 6.25,
+      "depth": {
+        "samples": 131072,
+        "front_triangles": 250880,
+        "faces_cast": 488385,
+        "mutual_hits": 71906,
+        "mutual_misses": 59166,
+        "coverage_agreement": 1.0,
+        "median_distance_error_mm": 0.007629,
+        "within_1mm": 0.9999027
+      },
+      "darker_pixels_over_10": 36054,
+      "brighter_pixels_over_10": 0,
+      "changed_shadow_texels_vs_start_over_10mm": 220396,
+      "image": "direct_0625.png",
+      "sha256": "d12e2f6b1b75b887da8f7b4c0b42816790d2ce9374d15a0e018a8a6ec2071dd8"
+    },
+    {
+      "t": 23.4,
+      "depth": {
+        "samples": 131072,
+        "front_triangles": 250878,
+        "faces_cast": 488385,
+        "mutual_hits": 71809,
+        "mutual_misses": 59263,
+        "coverage_agreement": 1.0,
+        "median_distance_error_mm": 0.007629,
+        "within_1mm": 0.9999025
+      },
+      "darker_pixels_over_10": 24829,
+      "brighter_pixels_over_10": 0,
+      "changed_shadow_texels_vs_start_over_10mm": 213410,
+      "image": "direct_2340.png",
+      "sha256": "22a67af2496a15d4dc59577affb7289ae9c292e2df1d8b5378248a5d9ab6d74a"
+    },
+    {
+      "t": 73.4,
+      "depth": {
+        "samples": 131072,
+        "front_triangles": 250856,
+        "faces_cast": 488385,
+        "mutual_hits": 72076,
+        "mutual_misses": 58996,
+        "coverage_agreement": 1.0,
+        "median_distance_error_mm": 0.007629,
+        "within_1mm": 0.9999029
+      },
+      "darker_pixels_over_10": 25625,
+      "brighter_pixels_over_10": 0,
+      "changed_shadow_texels_vs_start_over_10mm": 218907,
+      "image": "direct_7340.png",
+      "sha256": "a17d0781cabf02d9fe086fa15d33cf0bac8f89c0415501c30a8f77ff27c2888a"
+    }
+  ],
+  "scope": "Independent Vulkan CPU: first and second CGPROGRAMs, directional orthographic 84 x 42 m and 40 mm comparison bias, own projection. Not a Unity or VRChat runtime result.",
+  "stored_frames": [
+    "direct_0000.png",
+    "direct_0625.png"
+  ],
+  "driver_validation": "VK_LAYER_KHRONOS_validation / Debian 1.4.309.0-1, no errors"
+}

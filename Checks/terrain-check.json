@@ -1,0 +1,10 @@
+{
+  "triangles": 184489,
+  "graded_pads": 5,
+  "rocks_straddling_surface": 3378,
+  "landing_m2": 217.0,
+  "east_relief_m": 0.0875,
+  "impact_profiles": 100,
+  "earth_sector_max_deg": 4.297,
+  "highest_summit_deg": 17.421
+}

@@ -1,0 +1,332 @@
+{
+  "unity_inputs": {
+    "scene_sha256": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+    "input_estimate": "Unity mesh payload and hypothetical RGBA8 texture storage including declared mip levels, excluding compression, alignment, engine objects, render targets, additional texture copies and avatars. No runtime memory measurement.",
+    "meshes": 137,
+    "triangles": 675596,
+    "vertex_bytes": 41920680,
+    "index_bytes": 4053576,
+    "textures": [
+      {
+        "file": "alloy.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "blue.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "calf.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "deck.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "earth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "fines.png",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "mip_levels": 11,
+        "rgba8_bytes": 5592404
+      },
+      {
+        "file": "glyph.png",
+        "dimensions": [
+          1216,
+          660
+        ],
+        "mip_levels": 11,
+        "rgba8_bytes": 4279784
+      },
+      {
+        "file": "gold.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "grating.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "light.png",
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "mip_levels": 1,
+        "rgba8_bytes": 67108864
+      },
+      {
+        "file": "palette.png",
+        "dimensions": [
+          128,
+          2
+        ],
+        "mip_levels": 1,
+        "rgba8_bytes": 1024
+      },
+      {
+        "file": "reflections.png",
+        "dimensions": [
+          2048,
+          1024
+        ],
+        "mip_levels": 1,
+        "rgba8_bytes": 8388608
+      },
+      {
+        "file": "weave.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      },
+      {
+        "file": "wood.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mip_levels": 10,
+        "rgba8_bytes": 1398100
+      }
+    ],
+    "total_bytes": 143927840
+  },
+  "browser": {
+    "html_sha256": "533a1335170abc283f466b6d84a84a2470df8cb1d840d86097ca5a2b29d37d78",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "viewport": [
+      480,
+      270
+    ],
+    "max_supported_texture_edge": 8192,
+    "method": "Actual WebGL draw submissions at timeline 0, grouped by default and offscreen framebuffer. Software rendering. No timing or Unity draw estimate.",
+    "ranges": {
+      "main": {
+        "draws": {
+          "min": 18,
+          "median": 70,
+          "max": 90
+        },
+        "triangles": {
+          "min": 134392,
+          "median": 387845,
+          "max": 520753
+        }
+      },
+      "offscreen": {
+        "draws": {
+          "min": 32,
+          "median": 32,
+          "max": 32
+        },
+        "triangles": {
+          "min": 54382,
+          "median": 54382,
+          "max": 54382
+        }
+      },
+      "both": {
+        "draws": {
+          "min": 50,
+          "median": 102,
+          "max": 122
+        },
+        "triangles": {
+          "min": 188774,
+          "median": 442227,
+          "max": 575135
+        }
+      }
+    },
+    "observations": [
+      {
+        "name": "01  /  OBSERVATORY",
+        "main": {
+          "draws": 84,
+          "triangles": 481957
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "02  /  TRANSIT LINE",
+        "main": {
+          "draws": 83,
+          "triangles": 481381
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "03  /  DISH ARRAY",
+        "main": {
+          "draws": 62,
+          "triangles": 420654
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "04  /  TRANSIT",
+        "main": {
+          "draws": 83,
+          "triangles": 380373
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "05  /  HAB 03",
+        "main": {
+          "draws": 59,
+          "triangles": 432411
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "06  /  NURSERY",
+        "main": {
+          "draws": 72,
+          "triangles": 384712
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "07  /  EVA DECK",
+        "main": {
+          "draws": 28,
+          "triangles": 211776
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "08  /  PRESSURE TUBE",
+        "main": {
+          "draws": 90,
+          "triangles": 520753
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "09  /  SAMPLE LOCK",
+        "main": {
+          "draws": 70,
+          "triangles": 387845
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "10  /  EAST VISTA",
+        "main": {
+          "draws": 84,
+          "triangles": 491177
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "11  /  DESCENT",
+        "main": {
+          "draws": 25,
+          "triangles": 188608
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "12  /  CRATER 07",
+        "main": {
+          "draws": 18,
+          "triangles": 139971
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      },
+      {
+        "name": "13  /  IBIS 12",
+        "main": {
+          "draws": 24,
+          "triangles": 134392
+        },
+        "offscreen": {
+          "draws": 32,
+          "triangles": 54382
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "validator": "VK_LAYER_KHRONOS_validation / Debian 1.4.309.0-1",
+  "inserted_devices": 3,
+  "reported_validation_errors": 0,
+  "reported_vuid": 0,
+  "environment_notice": "Vulkan loader reporting VK_INSTANCE_LAYERS as configured",
+  "repeat_sha256": "5c9ab5890c71f6acf5b7065af7f9634311ba261ca4ea57a080c68d61605064fa",
+  "identical_results": true,
+  "identical_images": 10
+}

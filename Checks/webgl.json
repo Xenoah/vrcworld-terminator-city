@@ -1,0 +1,92 @@
+{
+  "browser": "156.0.8078.79",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "html_sha256": "533a1335170abc283f466b6d84a84a2470df8cb1d840d86097ca5a2b29d37d78",
+  "external_requests": 0,
+  "local_http": "PASS",
+  "tour": {
+    "starts": true,
+    "shots": [
+      "\u89b3\u6e2c\u7a93",
+      "\u4fdd\u5b88\u8eca Kestrel 06",
+      "\u6df1\u5b87\u5b99\u901a\u4fe1\u5c40",
+      "\u4e0e\u5727\u56de\u5eca T1",
+      "\u5c45\u4f4f\u533a HAB 03",
+      "\u8def\u9762\u70b9\u691c",
+      "\u8a66\u6599\u642c\u9001 E2",
+      "\u6c34\u8015\u683d\u57f9\u5ba4",
+      "\u7b2c7\u30af\u30ec\u30fc\u30bf\u30fc",
+      "\u6771\u88dc\u7d66\u5834 IBIS 12",
+      "\u6708\u9762\u90fd\u5e02 Terminator City"
+    ],
+    "duration": 54,
+    "restored": true
+  },
+  "offline_loaded_html": "PASS",
+  "direct_file_url": "blocked by managed Chromium policy, not tested",
+  "presets_safe": 13,
+  "ramp_vertical_m": 2.6,
+  "distance_round_trip_m": 79.22,
+  "extremes_z": [
+    -3.88,
+    36.41000000000028
+  ],
+  "moving_joints_observed": [
+    "Azimuth",
+    "Elevation",
+    "Kestrel_06",
+    "Elevation",
+    "Reach",
+    "Level",
+    "Hub_01",
+    "Hub_02",
+    "Hub_03",
+    "Hub_04",
+    "Hub_05",
+    "Hub_06",
+    "Flow E2 -1",
+    "Flow T1 -1",
+    "Flow T1 1",
+    "HAB_GrowthHistory",
+    "HAB_SpectralCarriage0",
+    "HAB_SpectralCarriage1",
+    "Lock Direction",
+    "Lock GateA",
+    "Lock GateB",
+    "Lock Pressure",
+    "Lock Sled"
+  ],
+  "rewind_0_4_27_0_equal": true,
+  "portrait_resize": true,
+  "coarse_pointer_joystick_m": 1.02,
+  "frames_800x450": [
+    {
+      "draws": 84,
+      "triangles": 481957,
+      "elapsed_ms": 7476.299999999814
+    },
+    {
+      "draws": 84,
+      "triangles": 481957,
+      "elapsed_ms": 5979.5
+    },
+    {
+      "draws": 66,
+      "triangles": 441907,
+      "elapsed_ms": 5962.5
+    },
+    {
+      "draws": 84,
+      "triangles": 481957,
+      "elapsed_ms": 6257.300000000279
+    }
+  ],
+  "portrait_frame_428x762": {
+    "draws": 51,
+    "triangles": 387771,
+    "elapsed_ms": 1893.7000000001863
+  },
+  "performance_note": "Chromium software rasterizer. Synchronous readback. Preview render pass only. Not a GPU or VRChat frame rate.",
+  "errors": []
+}

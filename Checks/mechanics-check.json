@@ -1,0 +1,109 @@
+{
+  "scene": "881ad73f81db8f3e328aada10caac42d79bf7c22cae84c84def4af3da0234859",
+  "samples_per_second": 120,
+  "wheels": {
+    "Hub_01": {
+      "radius_m": 0.6600001,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 4.6124,
+      "rate_error_um_s": 0.6798,
+      "terrain_clearance_mm": [
+        -3.4244,
+        -0.0028
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4228,
+        -4.0015
+      ]
+    },
+    "Hub_02": {
+      "radius_m": 0.6600001,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 4.6124,
+      "rate_error_um_s": 0.6798,
+      "terrain_clearance_mm": [
+        -3.4244,
+        -0.0014
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4228,
+        -4.0
+      ]
+    },
+    "Hub_03": {
+      "radius_m": 0.6600001,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 4.6124,
+      "rate_error_um_s": 0.6798,
+      "terrain_clearance_mm": [
+        -3.4243,
+        -0.0023
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4228,
+        -4.0022
+      ]
+    },
+    "Hub_04": {
+      "radius_m": 0.6600003,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 14.217,
+      "rate_error_um_s": 1.1344,
+      "terrain_clearance_mm": [
+        -3.424,
+        -0.0024
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4223,
+        -4.0008
+      ]
+    },
+    "Hub_05": {
+      "radius_m": 0.6600003,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 14.217,
+      "rate_error_um_s": 1.1344,
+      "terrain_clearance_mm": [
+        -3.424,
+        -0.0012
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4223,
+        -3.9996
+      ]
+    },
+    "Hub_06": {
+      "radius_m": 0.6600003,
+      "rotation_excursion_deg": 4687.8364,
+      "slip_um": 14.217,
+      "rate_error_um_s": 1.1344,
+      "terrain_clearance_mm": [
+        -3.424,
+        -0.0019
+      ],
+      "including_raised_track_marks_mm": [
+        -10.4223,
+        -4.0015
+      ]
+    }
+  },
+  "terrain_comparisons": 72006,
+  "terrain_triangles": 196485,
+  "track_mark_triangles": 3952,
+  "sensor": {
+    "max_speed_during_deployment_m_s": 0.0,
+    "max_tilt_change_deg": 4.3000000111703685e-06,
+    "max_road_speed_m_s": 1.5000004
+  },
+  "gate_samples": 5761,
+  "interlocks": {
+    "gate_lift_m": 1.096,
+    "simultaneously_open": 0,
+    "gauge_error_at_open_A_deg": 0.0,
+    "gauge_error_at_open_B_deg": 0.0,
+    "stroke_m": 3.48,
+    "moving_with_both_closed": 0,
+    "pressure_angle_excursion_deg": 166.0
+  },
+  "description": "Native mesh buffers and Hermite keyframes. Lowest vertex along the axle at each sampled time vs downward vertical terrain rays. Negative values indicate penetration in mm. Tread relief is measured separately. This is not continuous collision detection or a Unity play-mode test."
+}

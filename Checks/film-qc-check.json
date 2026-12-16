@@ -1,0 +1,133 @@
+{
+  "source_html": "533a1335170abc283f466b6d84a84a2470df8cb1d840d86097ca5a2b29d37d78",
+  "partial": false,
+  "frames": 1296,
+  "unique_png": 1296,
+  "sampling": "1/8 resolution luma, Rec.709 weights, cut boundaries omitted from temporal differences",
+  "shots": [
+    {
+      "shot": "観測窓",
+      "observations": 144,
+      "brightness_255": [
+        50.957,
+        70.019
+      ],
+      "min_contrast": 60.974,
+      "mean_frame_delta": 6.236,
+      "max_frame_delta": 7.197
+    },
+    {
+      "shot": "保守車 Kestrel 06",
+      "observations": 96,
+      "brightness_255": [
+        49.838,
+        56.232
+      ],
+      "min_contrast": 52.564,
+      "mean_frame_delta": 5.344,
+      "max_frame_delta": 5.876
+    },
+    {
+      "shot": "深宇宙通信局",
+      "observations": 120,
+      "brightness_255": [
+        60.497,
+        74.39
+      ],
+      "min_contrast": 66.481,
+      "mean_frame_delta": 8.005,
+      "max_frame_delta": 9.033
+    },
+    {
+      "shot": "与圧回廊 T1",
+      "observations": 96,
+      "brightness_255": [
+        47.694,
+        74.409
+      ],
+      "min_contrast": 46.343,
+      "mean_frame_delta": 11.641,
+      "max_frame_delta": 23.864
+    },
+    {
+      "shot": "居住区 HAB 03",
+      "observations": 96,
+      "brightness_255": [
+        64.866,
+        67.568
+      ],
+      "min_contrast": 44.035,
+      "mean_frame_delta": 5.168,
+      "max_frame_delta": 6.083
+    },
+    {
+      "shot": "路面点検",
+      "observations": 120,
+      "brightness_255": [
+        27.384,
+        48.783
+      ],
+      "min_contrast": 38.708,
+      "mean_frame_delta": 7.45,
+      "max_frame_delta": 9.083
+    },
+    {
+      "shot": "試料搬送 E2",
+      "observations": 168,
+      "brightness_255": [
+        55.066,
+        56.809
+      ],
+      "min_contrast": 53.622,
+      "mean_frame_delta": 1.112,
+      "max_frame_delta": 1.534
+    },
+    {
+      "shot": "水耕栽培室",
+      "observations": 96,
+      "brightness_255": [
+        65.228,
+        69.075
+      ],
+      "min_contrast": 42.169,
+      "mean_frame_delta": 6.909,
+      "max_frame_delta": 8.381
+    },
+    {
+      "shot": "第7クレーター",
+      "observations": 96,
+      "brightness_255": [
+        55.755,
+        61.092
+      ],
+      "min_contrast": 50.164,
+      "mean_frame_delta": 9.679,
+      "max_frame_delta": 12.046
+    },
+    {
+      "shot": "東補給場 IBIS 12",
+      "observations": 96,
+      "brightness_255": [
+        69.516,
+        77.987
+      ],
+      "min_contrast": 55.964,
+      "mean_frame_delta": 4.1,
+      "max_frame_delta": 4.769
+    },
+    {
+      "shot": "月面都市 Terminator City",
+      "observations": 168,
+      "brightness_255": [
+        56.91,
+        58.674
+      ],
+      "min_contrast": 55.528,
+      "mean_frame_delta": 5.467,
+      "max_frame_delta": 6.359
+    }
+  ],
+  "movie_sha256": "b394989e6c4555ae12280746986ea5593a4885e41136c4356c0fc660a880a84d",
+  "checked_against_source": 66,
+  "worst_reference_L1_error_255": 2.003
+}

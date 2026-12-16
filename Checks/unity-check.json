@@ -1,0 +1,53 @@
+{
+  "scene": "TerminatorCity.unity",
+  "components": {
+    "RenderSettings": 1,
+    "GameObject": 297,
+    "Transform": 297,
+    "Camera": 1,
+    "MonoBehaviour": 2,
+    "Light": 1,
+    "MeshFilter": 137,
+    "MeshRenderer": 137,
+    "Animator": 7,
+    "BoxCollider": 110,
+    "SceneRoots": 1
+  },
+  "vertices": 1048017,
+  "triangles": 675596,
+  "animations": {
+    "Communications_48s": 2,
+    "Rover_100s": 10,
+    "Station_12s": 3,
+    "Quarters_12s": 1,
+    "Quarters_23s": 1,
+    "Quarters_24s": 1,
+    "Freight_48s": 5
+  },
+  "joints": 23,
+  "grid_m": 0.05,
+  "walk": {
+    "0.29": {
+      "height": 1.85,
+      "area_m2": 1097.23,
+      "components": 1,
+      "targets": 19,
+      "blocked_samples": 7
+    },
+    "0.35": {
+      "height": 2.15,
+      "area_m2": 1057.79,
+      "components": 1,
+      "targets": 19,
+      "blocked_samples": 7
+    },
+    "0.45": {
+      "height": 2.35,
+      "area_m2": 1001.64,
+      "components": 1,
+      "targets": 19,
+      "blocked_samples": 7
+    }
+  },
+  "unity_editor": "not run"
+}

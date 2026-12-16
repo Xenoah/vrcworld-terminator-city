@@ -1,0 +1,51 @@
+{
+  "blender": "4.3.2",
+  "file": "TerminatorCity.blend",
+  "sha256": "482e256efeaccfed71e659ea64444fe6625f69e3765bdc63c0ab5f4b241123ea",
+  "objects": 2640,
+  "collections": 16,
+  "object_types": {
+    "EMPTY": 488,
+    "MESH": 1937,
+    "CURVE": 130,
+    "LIGHT": 50,
+    "FONT": 28,
+    "CAMERA": 7
+  },
+  "materials": 62,
+  "modifiers": {
+    "BEVEL": 786,
+    "ARRAY": 13,
+    "SOLIDIFY": 3,
+    "WEIGHTED_NORMAL": 14
+  },
+  "packed_images": 11,
+  "actions": 23,
+  "fps": 30,
+  "units": "METRIC",
+  "unit_scale": 1.0,
+  "modules": {
+    "terrain": 184489,
+    "colony": 146756,
+    "communications": 33812,
+    "rover": 44002,
+    "station": 42294,
+    "quarters": 83572,
+    "freight": 23108,
+    "viaduct": 29132,
+    "transect": 13454,
+    "earth": 2,
+    "armour": 23432,
+    "concourse": 9619,
+    "geology": 11996,
+    "lander": 15352,
+    "skyline": 14614
+  },
+  "export": {
+    "evaluated_triangles": 675634,
+    "evaluated_objects": 2095,
+    "baked_lights": 49,
+    "animated_transforms": 23,
+    "colliders": 110
+  }
+}

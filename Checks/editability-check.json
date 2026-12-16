@@ -1,0 +1,31 @@
+{
+  "blender": "4.3.2",
+  "original_blend": "714f2c2a7e9937286b62b2b2596ec374fdc7403ade99623eb91fbae858db4b69",
+  "edited_copy": "7f605e3f4db3d77bb2453959371a128de0d783bac81215aa8aaa218e923c2f7a",
+  "exercise_package": "a1ddd7da166a7de6bb1cc5abc2b622c46516597f9bdd38b2226665d84a67ccd5",
+  "extra_plate_triangles": 108,
+  "material": {
+    "srgb": [
+      55,
+      182,
+      144
+    ],
+    "metallic": 0.56,
+    "roughness": 0.29
+  },
+  "centre_unity_m": [
+    66.123,
+    9.02,
+    -62.217
+  ],
+  "size_unity_m": [
+    0.342,
+    0.217,
+    0.561
+  ],
+  "chart_initial_span_m": 1.083,
+  "chart_revised_span_m": 0.8664,
+  "note": "This separate test variant was not distributed. It was reopened and exported to an isolated Unity asset tree. No Unity Editor was launched.",
+  "public_master_sha256": "482e256efeaccfed71e659ea64444fe6625f69e3765bdc63c0ab5f4b241123ea",
+  "public_master_note": "Historical test of the authoring copy. Packed paths and file browser settings were made relative for distribution. Mesh export, rig, packed textures and 139150 sampled poses match."
+}

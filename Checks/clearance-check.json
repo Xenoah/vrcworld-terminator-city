@@ -1,0 +1,57 @@
+{
+  "spacing_m": 0.05,
+  "reference": "Unity collider walkability, exported Blender static mesh including glass. Labels excluded. Centre rays, Y-up, Z south. Central samples are over 30 cm inside the usable grid.",
+  "checks": {
+    "0.29": {
+      "height": 1.85,
+      "grid_points": 438891,
+      "central_grid_points": 382054,
+      "overhead": {
+        "threshold": "stationary surface within body height, starting 7.5 cm above floor",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      },
+      "floor_contact": {
+        "threshold": "render geometry farther than 7.5 cm below collider",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      }
+    },
+    "0.35": {
+      "height": 2.15,
+      "grid_points": 423116,
+      "central_grid_points": 366578,
+      "overhead": {
+        "threshold": "stationary surface within body height, starting 7.5 cm above floor",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      },
+      "floor_contact": {
+        "threshold": "render geometry farther than 7.5 cm below collider",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      }
+    },
+    "0.45": {
+      "height": 2.35,
+      "grid_points": 400654,
+      "central_grid_points": 344719,
+      "overhead": {
+        "threshold": "stationary surface within body height, starting 7.5 cm above floor",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      },
+      "floor_contact": {
+        "threshold": "render geometry farther than 7.5 cm below collider",
+        "violations": 0,
+        "central_violations": 0,
+        "examples": []
+      }
+    }
+  }
+}

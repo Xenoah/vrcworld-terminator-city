@@ -1,0 +1,18 @@
+{
+  "canonical": {
+    "meshes": 379,
+    "vertices": 1041506,
+    "triangles": 675596,
+    "materials": 62
+  },
+  "runtime": {
+    "meshes": 137,
+    "vertices": 1048017,
+    "triangles": 675596,
+    "materials": 13
+  },
+  "same_oriented_triangle_corners": true,
+  "corner_sha256": "64da17a0a9ea170c7b8823df3d3513c5d227ab28de7cf8180c32672c479acc4c",
+  "runtime_bytes": 37451628,
+  "palette_width": 128
+}

@@ -1,0 +1,63 @@
+{
+  "guide_sha256": "4f9bbaa46eed8444718a8a939253d1e3e7277b49c87704958989633841cd9d7b",
+  "browser": "156.0.8078.79",
+  "draft": false,
+  "external_requests": 0,
+  "preset_images": [
+    "096f24dd8dffbca5520491414a15b2c99ee773fb464d028a40e6b79e80eb6e2d",
+    "cef93b3790f1e73cb7916d56cb7c447b8c8129a52d470993be5239d0be4e892f",
+    "b911ccee626c6f70d6674e1abe00cabf965342d4013d677608364d297cf20a57",
+    "c76da9d8bfb81247efe955ceb2f8449cbc3282f21fd2db2cc9f0e817fe8afb43",
+    "dc9ed4bda3470740debfc98b9dad87e8e9a9838e2578ca20c9b4e910106b5c02",
+    "cf328af9f42c21ba1ae21cdf7226692a913adce61cc6112bd9e73d33eef91e8b",
+    "3c0dde74a4fef7dd0eaface1656812e39eda926ad22fbffef579ae8c1389c0c6",
+    "53ebee754267c5c9fe072a103e881502275c0d32fc9d77861313162a9c1b6308",
+    "3cd954bd51adebc25d4bb01d27ca6e3365859dd04880862e577515871fdb1c01",
+    "a994b7600835a4070e320b2be41aec28547878a4b91feea2ff247fc303b1bdc0",
+    "d18ff12362162a4416d223a381cf0c05c42af46776f37a7376124a2de852daa5",
+    "216c945039ec8303a3dbf4a1374cac509a18ebe68348440e3246c0a4d16c247d",
+    "da38430cf2e25a69154b346ee28ffc147b00339df77ad7b6ea7dd6258c758ef4"
+  ],
+  "arrows": true,
+  "keyboard": true,
+  "local_links": 9,
+  "walk_opened": true,
+  "dimensions": [
+    {
+      "viewport": [
+        1440,
+        960
+      ],
+      "smallest_visible_marker_px": 33.35
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "smallest_visible_marker_px": 26.19
+    },
+    {
+      "viewport": [
+        820,
+        820
+      ],
+      "smallest_visible_marker_px": 26.19
+    },
+    {
+      "viewport": [
+        390,
+        845
+      ],
+      "smallest_visible_marker_px": 29.32
+    },
+    {
+      "viewport": [
+        320,
+        626
+      ],
+      "smallest_visible_marker_px": 23.55
+    }
+  ],
+  "errors": []
+}
