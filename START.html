@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Terminator City ｜ 月面都市ガイド</title>
+<style>
+:root{--base:#111a20;--ink:#e5edf0;--sky:#a5bac5;--line:#31434c;--accent:#f6ae68;--ice:#a2e7e7;--mono:ui-monospace,'Consolas','Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1350px;background:#0b1217;color:var(--ink);font:15px/1.7 system-ui,'Yu Gothic UI',sans-serif;overflow-wrap:anywhere}
+header,main,footer{margin-inline:clamp(16px,4vw,64px)}
+header,header>div,nav,.top,.notes,.scroll,.pager,.readout{display:flex;align-items:center}
+header{justify-content:space-between;gap:16px;padding:28px 0 23px;border-bottom:1px solid var(--line)}
+header>div{gap:16px}
+small,.code,.top,.readout,.scroll,.number{font:600 13px var(--mono);letter-spacing:.08em}
+small{display:block;color:var(--accent);font-size:12px}
+h1,h2,p{margin:0}
+h1{line-height:1.1;font-size:clamp(26px,3.2vw,42px);font-weight:650;letter-spacing:-.035em}
+h2{font-size:clamp(22px,2.5vw,32px);font-weight:600}
+.logo{width:68px;height:68px}
+nav{gap:12px}
+a{color:var(--ice);text-underline-offset:5px;cursor:pointer}
+nav a{display:flex;align-items:center;border:1px solid #4e626c;padding:10px 18px;min-height:48px;color:var(--ink);font-weight:600;text-decoration:none;gap:12px}
+nav a:first-child{background:var(--ice);color:#092026;border-color:transparent}
+nav a:hover{background:#e5f8f8;color:#112529}
+main{display:grid;grid-template-columns:minmax(320px,.76fr) minmax(0,1.46fr);gap:clamp(24px,3.2vw,55px);padding-top:24px}
+.top{justify-content:space-between;gap:10px;padding-bottom:15px;font-size:13px;color:var(--sky)}
+.top strong{font-family:system-ui,sans-serif;color:var(--ink);font-size:15px}
+#chart{background:#101b22;border:1px solid var(--line);display:block;width:100%;max-height:80vh}
+#chart text{font:600 22px var(--mono);fill:var(--sky);letter-spacing:.02em}
+#chart g[role]{cursor:pointer;outline:none}
+#chart g[role] .ring{stroke:#90aeb7;stroke-width:2;fill:#122733}
+#chart g[role] .anchor{fill:var(--ice)}
+#chart g[role] path{stroke:#8bbbc7;stroke-width:2}
+#chart g[role] text{fill:#deeff5;font-size:23px}
+#chart g[role]:is(:hover,:focus-visible) .ring{stroke:white;stroke-width:5}
+#chart g[role][aria-pressed=true] .ring{fill:var(--accent);stroke:var(--accent)}
+#chart g[role][aria-pressed=true] text{fill:#211607}
+#chart g[role][aria-pressed=true] path{stroke:var(--accent);stroke-width:3}
+#chart g[role][aria-pressed=true] .anchor{fill:white}
+#chart polyline{fill:none;stroke:#ffc382;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.notes{gap:20px;font-size:13px;color:var(--sky);padding-top:12px}
+.notes i{display:inline-block;height:10px;width:18px;background:#386373;margin-right:8px}
+.notes span:nth-child(2) i{background:var(--accent);height:3px;vertical-align:middle}
+.readout{justify-content:space-between;gap:12px;padding-bottom:17px;line-height:20px;color:var(--ice)}
+#photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--base)}
+.image{display:block;position:relative}
+.image span{position:absolute;bottom:12px;right:12px;border:1px solid #fff5;padding:3px 8px;background:#091013c9;color:var(--ink);font-size:12px}
+.pager{justify-content:space-between;gap:12px;margin:18px 0 7px}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid #5a707c;height:44px;min-width:44px;cursor:pointer}
+button:hover{color:#fff;border-color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.scroll{gap:11px}
+.scroll button{font-size:20px}
+code,.code{font-family:var(--mono);color:var(--ice);letter-spacing:.01em}
+#caption{font-size:clamp(15px,1.35vw,18px);min-height:3.5em}
+.helper{border-top:1px solid var(--line);color:var(--sky);font-size:14px;margin-top:18px;padding-top:16px}
+footer{margin-top:28px;margin-bottom:36px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:35px;color:var(--sky);font-size:14px}
+h3{color:var(--ink);font-size:16px;margin:0 0 8px}footer p+p{margin-top:8px}
+@media(max-width:920px){header{flex-wrap:wrap}header>div{gap:10px}.logo{width:46px;height:46px}nav a{font-size:14px;padding:8px 14px}#caption{min-height:5.3em}.readout,.scroll{font-size:12px;gap:6px}}
+@media(max-width:780px){main,footer{grid-template-columns:1fr}main{padding-top:15px}section{grid-row:1}.scroll button{height:42px;min-width:42px}.readout{padding-bottom:11px}.helper{margin-top:8px;padding-top:9px}.pager{margin-top:12px}header{padding:19px 0 15px}nav{width:100%}nav a{flex:1;justify-content:center;gap:6px;padding-inline:4px}#chart{max-height:none}.notes{justify-content:space-between}.logo{width:52px;height:52px}h1{font-size:31px}#caption{min-height:5.3em}.scroll{gap:7px}.top,.notes{letter-spacing:0}}
+@media(max-width:420px){.readout{font-size:10px}.scroll .code{display:none}nav a{font-size:13px}.top{font-size:12px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+<div>
+<svg class="logo" viewBox="0 0 68 68" aria-hidden="true">
+<circle cx="34" cy="34" r="28" fill="none" stroke="#90b7be" stroke-width="1.5"/>
+<path d="M34 6a28 28 0 0 0 0 56C15 52 15 16 34 6" fill="#f6ae68"/>
+<path d="M2 46L66 22M2 51L66 27" fill="none" stroke="#b7e8ed" stroke-width="1.8"/>
+<circle cx="48" cy="18" r="3.5" fill="#b7e8ed"/></svg>
+<div><small>LUNAR WALK　/　月面都市</small><h1>Terminator City</h1></div>
+</div>
+<nav aria-label="プレビュー">
+<a id="walk" href="Preview/TerminatorCity.html">展望回廊から歩く <span>→</span></a>
+<a id="film" href="Preview/TerminatorCity_Tour.mp4">▶　54秒で見る</a>
+</nav>
+</header>
+<main>
+<aside>
+<div class="top"><strong>見学マップ</strong><span>296 m　/　13地点</span></div>
+<svg id="chart" viewBox="-240 -332 680 927" aria-label="北が上の月面都市見学マップ。地点番号を選ぶと写真と説明が切り替わります。">
+<defs><pattern id="marks" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+<path d="M0 100V0H100" fill="none" stroke="#203540" stroke-width="2"/><path d="M0 8V0H8" fill="none" stroke="#3b5e6a" stroke-width="3"/>
+</pattern></defs>
+<rect x="-240" y="-332" width="680" height="927" fill="url(#marks)"/>
+<path d="M-182 -286l13 40-13-8-13 8z" fill="#a2e7e7"/><text x="-182" y="-214" text-anchor="middle">N</text>
+<g fill="none" stroke="#405560" stroke-width="2"><path d="M-231 -140H307" stroke-dasharray="7 9"/><circle cx="130" cy="-240" r="43"/><path d="M82 -240H178M130 -288V-192"/></g>
+<text x="-210" y="-157">KESTREL 06</text><text x="-4" y="-232">DS-04</text>
+<path d="M3055,-2845h795v35H3055ZM3090,-2810h760v5H3090ZM3100,-2805h750v10H3100ZM3105,-2795h745v290H3105ZM3100,-2505h750v5H3100ZM3095,-2500h755v5H3095ZM3080,-2495h770v5H3080ZM3055,-2490h795v440H3055ZM3320,-2050h285v5H3320ZM3325,-2045h275v5H3325ZM3330,-2040h265v5H3330ZM3335,-2035h255v1895H3335ZM-1710,-385h3460v250H-1710ZM3330,-140h260v5H3330ZM3325,-135h265v5H3325ZM-1710,-135h3465v10H-1710ZM3320,-130h270v5H3320ZM-1710,-125h3475v5H-1710ZM1820,-125h1770v5H1820ZM-1710,-120h5300v245H-1710ZM-1710,125h3475v5H-1710ZM1820,125h1770v5H1820ZM3320,130h270v5H3320ZM-1710,130h3465v10H-1710ZM3325,135h265v5H3325ZM3330,140h260v5H3330ZM-1710,140h3460v170H-1710ZM-1710,310h165v5H-1710ZM-1230,310h665v5H-1230ZM-250,310h505v5H-250ZM570,310h665v5H570ZM1550,310h200v5H1550ZM-1225,315h655v5H-1225ZM575,315h655v5H575ZM-1710,315h155v10H-1710ZM-1220,320h645v5H-1220ZM-240,315h485v10H-240ZM580,320h645v5H580ZM1560,315h190v10H1560ZM-1215,325h635v55H-1215ZM585,325h635v55H585ZM-1215,380h55v5H-1215ZM-635,380h55v5H-635ZM585,380h55v5H585ZM1165,380h55v5H1165ZM-1215,385h50v5H-1215ZM-630,385h50v5H-630ZM585,385h50v5H585ZM1170,385h50v5H1170ZM-1215,390h45v10H-1215ZM-625,390h45v10H-625ZM585,390h45v10H585ZM1175,390h45v10H1175ZM-1710,325h150v90H-1710ZM-1215,400h40v15H-1215ZM-620,400h40v15H-620ZM-235,325h475v90H-235ZM585,400h40v15H585ZM1180,400h40v15H1180ZM1565,325h185v90H1565ZM-1710,415h130v5H-1710ZM-215,415h435v5H-215ZM1585,415h165v5H1585ZM-1710,420h125v5H-1710ZM-210,420h425v5H-210ZM1590,420h160v5H1590ZM-1710,425h120v5H-1710ZM-205,425h415v5H-205ZM1595,425h155v5H1595ZM-1710,430h115v15H-1710ZM-200,430h405v15H-200ZM1600,430h150v15H1600ZM-135,445h275v5H-135ZM-130,450h265v5H-130ZM-125,455h255v5H-125ZM-120,460h245v80H-120ZM-125,540h255v5H-125ZM-130,545h265v5H-130ZM-135,550h275v5H-135ZM-170,555h345v495H-170ZM-135,1050h275v5H-135ZM-130,1055h265v5H-130ZM-125,1060h255v5H-125ZM-120,1065h245v75H-120ZM-125,1140h255v5H-125ZM-130,1145h265v5H-130ZM-205,1150h430v5H-205ZM-205,1155h435v5H-205ZM-205,1160h440v5H-205ZM-205,1165h765v40H-205ZM-205,1205h670v5H-205ZM-210,1210h665v5H-210ZM-210,1215h660v5H-210ZM-215,1220h660v5H-215ZM-220,1225h665v5H-220ZM-555,1230h1000v120H-555ZM-555,1350h225v5H-555ZM-315,1350h760v5H-315ZM-555,1355h215v5H-555ZM-305,1355h750v5H-305ZM-295,1360h740v5H-295ZM-555,1360h210v10H-555ZM-285,1365h730v5H-285ZM-555,1370h205v5H-555ZM-280,1370h725v5H-280ZM-555,1375h200v5H-555ZM-270,1375h715v5H-270ZM-475,1380h120v5H-475ZM-260,1380h705v5H-260ZM-470,1385h110v5H-470ZM-255,1385h700v5H-255ZM-465,1390h105v5H-465ZM-245,1390h690v5H-245ZM-460,1395h95v5H-460ZM-235,1395h680v5H-235ZM-230,1400h675v5H-230ZM-460,1400h90v10H-460ZM-460,1410h85v5H-460ZM-225,1405h670v10H-225ZM-460,1415h80v10H-460ZM-460,1425h75v10H-460ZM-220,1415h665v20H-220ZM-460,1435h70v10H-460ZM-225,1435h670v10H-225ZM-230,1445h675v5H-230ZM-460,1445h65v15H-460ZM-235,1450h680v10H-235ZM-460,1460h70v10H-460ZM-240,1460h685v10H-240ZM-460,1470h75v5H-460ZM-245,1470h695v5H-245ZM-460,1475h80v5H-460ZM-250,1475h705v5H-250ZM-460,1480h90v5H-460ZM-250,1480h740v5H-250ZM-460,1485h100v5H-460ZM-460,1490h105v5H-460ZM-255,1485h745v10H-255ZM-460,1495h115v5H-460ZM-260,1495h750v5H-260ZM-460,1500h125v5H-460ZM-460,1505h130v5H-460ZM-265,1500h755v10H-265ZM-460,1510h140v5H-460ZM-270,1510h760v5H-270ZM-460,1515h150v5H-460ZM-275,1515h535v5H-275ZM395,1515h95v5H395ZM-460,1520h5v5H-460ZM-315,1520h15v5H-315ZM-280,1520h535v5H-280ZM405,1520h85v5H405ZM-310,1525h560v5H-310ZM-305,1530h550v5H-305ZM410,1525h80v10H410ZM-300,1535h545v5H-300ZM-300,1540h540v125H-300ZM-300,1665h545v5H-300ZM415,1535h75v135H415ZM-305,1670h550v5H-305ZM-310,1675h560v5H-310ZM410,1670h80v10H410ZM-460,1680h5v5H-460ZM-315,1680h15v5H-315ZM-280,1680h535v5H-280ZM405,1680h85v5H405ZM-460,1685h150v5H-460ZM-275,1685h535v5H-275ZM395,1685h95v5H395ZM-460,1690h140v5H-460ZM-270,1690h760v5H-270ZM-460,1695h130v5H-460ZM-460,1700h125v5H-460ZM-265,1695h755v10H-265ZM-460,1705h115v5H-460ZM-260,1705h750v5H-260ZM-460,1710h105v5H-460ZM-460,1715h100v5H-460ZM-255,1710h745v10H-255ZM-460,1720h90v5H-460ZM-250,1720h740v5H-250ZM-460,1725h80v5H-460ZM-250,1725h705v5H-250ZM-460,1730h75v5H-460ZM-245,1730h695v5H-245ZM-460,1735h70v10H-460ZM-240,1735h685v10H-240ZM-235,1745h680v10H-235ZM-460,1745h65v15H-460ZM-230,1755h675v5H-230ZM-460,1760h70v10H-460ZM-225,1760h670v10H-225ZM-460,1770h75v10H-460ZM-460,1780h80v10H-460ZM-220,1770h665v20H-220ZM-460,1790h85v5H-460ZM-225,1790h670v10H-225ZM-460,1795h90v10H-460ZM-230,1800h675v5H-230ZM-460,1805h95v5H-460ZM-235,1805h680v5H-235ZM-465,1810h105v5H-465ZM-245,1810h690v5H-245ZM-470,1815h110v5H-470ZM-255,1815h700v5H-255ZM-475,1820h120v5H-475ZM-260,1820h705v5H-260ZM-555,1825h200v5H-555ZM-270,1825h715v5H-270ZM-555,1830h205v5H-555ZM-280,1830h725v5H-280ZM-285,1835h730v5H-285ZM-555,1835h210v10H-555ZM-295,1840h740v5H-295ZM-555,1845h215v5H-555ZM-305,1845h750v5H-305ZM-555,1850h225v5H-555ZM-315,1850h760v5H-315ZM-555,1855h1000v130H-555ZM-555,1985h1005v5H-555ZM-555,1990h1010v5H-555ZM-230,1995h695v5H-230ZM-220,2000h780v5H-220ZM-215,2005h775v5H-215ZM-210,2010h770v30H-210ZM-210,2040h445v5H-210ZM-210,2045h440v5H-210ZM-210,2050h435v5H-210ZM-130,2055h265v5H-130ZM-125,2060h255v5H-125ZM-120,2065h245v75H-120ZM-125,2140h255v5H-125ZM-130,2145h265v5H-130ZM-135,2150h275v5H-135ZM-170,2155h355v495H-170ZM-135,2650h275v5H-135ZM-130,2655h265v5H-130ZM-125,2660h255v5H-125ZM-120,2665h245v55H-120ZM-125,2720h255v10H-125ZM-135,2730h275v5H-135ZM-220,2735h445v5H-220ZM-225,2740h455v10H-225ZM-235,2750h475v5H-235ZM-1290,2755h2585v275H-1290ZM-1295,3030h2595v10H-1295ZM-1300,3040h2600v5H-1300ZM-1305,3045h2605v5H-1305ZM-1315,3050h2615v10H-1315ZM3335,145h255v2915H3335ZM-1325,3060h2625v5H-1325ZM-1885,3065h3190v5H-1885ZM3330,3060h260v10H3330ZM-1885,3070h3195v5H-1885ZM3325,3070h265v5H3325ZM-1885,3075h3200v5H-1885ZM3320,3075h270v5H3320ZM-1885,3080h5475v245H-1885ZM-1885,3325h3200v5H-1885ZM-1885,3330h3195v5H-1885ZM-1885,3335h3190v5H-1885ZM-1885,3340h3185v10H-1885ZM-1885,3350h290v5H-1885ZM-1320,3350h2620v5H-1320ZM-1885,3355h285v5H-1885ZM-1305,3355h2605v5H-1305ZM-1885,3360h280v5H-1885ZM-1300,3360h2600v5H-1300ZM-1295,3365h2595v10H-1295ZM-1290,3375h2585v270H-1290ZM-1885,3365h275v1575H-1885ZM-1890,4940h285v15H-1890ZM-1895,4955h295v5H-1895ZM-1905,4960h315v5H-1905ZM-2040,4965h650v20H-2040ZM-1175,4965h1770v20H-1175ZM805,4965h145v35H805ZM-1175,4985h1765v20H-1175ZM-2040,4985h655v40H-2040ZM-1170,5005h1760v35H-1170ZM-1170,5040h1755v5H-1170ZM800,5000h150v60H800ZM-2040,5025h660v40H-2040ZM-1165,5045h1750v35H-1165ZM-1170,5080h1755v5H-1170ZM-1170,5085h1760v5H-1170ZM-1175,5090h1770v5H-1175ZM795,5060h155v35H795ZM-2040,5065h665v35H-2040ZM-1190,5095h1790v5H-1190ZM-2040,5100h670v5H-2040ZM-1230,5100h1865v5H-1230ZM790,5095h160v10H790ZM-2040,5105h675v5H-2040ZM-1270,5105h1960v5H-1270ZM785,5105h165v5H785ZM-2040,5110h680v5H-2040ZM-1315,5110h2065v5H-1315ZM775,5110h175v5H775ZM-2040,5115h2990v220H-2040ZM-2040,5335h1400v5H-2040ZM-360,5335h1310v5H-360ZM-2040,5340h1395v5H-2040ZM-355,5340h1305v5H-355ZM-2040,5345h1390v5H-2040ZM-350,5345h1300v10H-350ZM-2040,5350h1385v105H-2040ZM-345,5355h1295v100H-345Z" fill="#386373" transform="scale(.1)" shape-rendering="crispEdges"/>
+<polyline points="0.00,-26.90 -9.20,-34.00 108.00,-34.00 108.00,0.00 344.50,0.00 344.00,-220.00 344.40,321.00 -13.00,320.00 -175.00,320.00 -175.00,520.00 -11.20,520.00 -11.20,531.70 -11.20,520.00 -175.00,520.00 -175.00,320.00 0.00,320.00 -3.40,240.00 0.00,174.20 0.00,146.00 0.00,97.50 0.00,6.10 0.00,-26.90"/>
+<path d="M198 530H298M198 521V539M298 521V539" fill="none" stroke="#a5bac5" stroke-width="3"/>
+<text x="316" y="537">10 m</text>
+<g id="stops"></g>
+</svg>
+<div class="notes"><span><i></i>歩行範囲（半径29cm）</span><span><i></i>推奨ルート</span></div>
+</aside>
+<section aria-label="見学地点">
+<div class="readout"><span id="code"></span><span id="meter"></span></div>
+<a id="picture" class="image" href="Views/shot0.png"><img width="1600" height="900" style="height:auto" id="photo" src="Views/shot0.png" alt="展望回廊からの風景"><span>画像を開く ↗</span></a>
+<div class="pager"><h2 id="name" aria-live="polite">展望回廊</h2>
+<div class="scroll"><button id="back" aria-label="順路を戻る">←</button><span id="step" class="code"></span><button id="next" aria-label="順路を進む">→</button></div></div>
+<p id="caption"></p>
+<p class="helper">地図の番号を選ぶと、その場所の実画面が開きます。左右キーで見学順に進めます。歩行版は展望回廊から始まり、右上の矢印で番号順に移動できます。</p>
+<noscript>地図の地点選択には JavaScript が必要です。動画とフォルダー内の画像はそのまま開けます。</noscript>
+</section>
+</main>
+<footer>
+<div><h3>ブラウザーで歩く</h3>
+<p>WASD で歩き、ドラッグで見回します。T でツアー、Space で一時停止、H で操作案内を表示します。地点の切り替えは右上の矢印です。タッチ操作では左下の丸いスティックを使います。</p>
+<p><a href="Preview/Observatory360.html">展望回廊を360°見渡す</a> では Blender の静止画を回転できます。表示には WebGL 2 を使用します。画面が開かないときは <a href="README.ja.md">README</a> のローカル表示手順をご覧ください。</p></div>
+<div><h3>Blender と VRChat</h3><p><a href="Cycles/index.html">Blender で描いた月面都市の写真を見る</a></p><p><a href="Blender/TerminatorCity.blend">Blender 4.3.2 の原本</a>は Space で動かせます。PC 版は Creator Companion の新規 World へ <a href="TerminatorCity.unitypackage">Unity パッケージ</a>を読み込み、<code>Assets/TerminatorCity/TerminatorCity.unity</code> を開いてください。</p>
+<p>Unity と VRChat での実行は未確認です。<a href="SDK-checks.ja.md">導入と実機確認</a></p></div>
+</footer>
+<script>
+const stops=[{"n": 1, "title": "展望回廊", "text": "正面の小さな地球と、足元を横切る6輪の保守車を探してください。右手の大きな白い皿が通信アンテナです。", "id": "OBSERVATORY", "distance": 0.0, "anchor": [0.0, -2.69], "waypoint": [0.0, -2.69], "label": [0, -10]}, {"n": 2, "title": "保守車線", "text": "ローバーは100秒で1往復します。両端で一度足を止め、前方のアームを伸ばして路面を点検します。", "id": "TRANSIT LINE", "distance": 1.2, "anchor": [-0.92, -3.82], "waypoint": [-0.92, -3.4], "label": [-9, -9]}, {"n": 3, "title": "深宇宙通信局", "text": "通信アンテナ DS-04 は、基台の旋回と皿の上下が別々に動きます。窓沿いに東へ進むと連絡橋が見えます。", "id": "DISH ARRAY", "distance": 12.9, "anchor": [10.8, -3.77], "waypoint": [10.8, -3.4], "label": [11, -10]}, {"n": 10, "title": "東展望台", "text": "東の橋の北端です。通信設備の先にドームと居住棟が並びます。同じ橋を南へ進むと補給場を望めます。", "id": "EAST VISTA", "distance": 61.9, "anchor": [34.4, -22.0], "waypoint": [34.4, -22.0], "label": [26, -23]}, {"n": 13, "title": "東補給場", "text": "東南側の手すり越しに、太陽電池を開いた補給船 Ibis 12 とその着陸脚が見えます。", "id": "IBIS 12", "distance": 116.0, "anchor": [34.44, 32.1], "waypoint": [34.44, 32.1], "label": [34.5, 39]}, {"n": 7, "title": "南デッキ", "text": "西のスロープは月面へ、東の連絡橋は補給場を見渡せる歩廊へ通じます。居住棟に戻るには北へ。", "id": "EVA DECK", "distance": 151.8, "anchor": [-1.3, 32.0], "waypoint": [-1.3, 32.0], "label": [0, 38]}, {"n": 11, "title": "調査区への坂", "text": "西側の折れ角から高低差2.6mを下ります。坂の下で東へ向かうと調査地点です。", "id": "DESCENT", "distance": 168.0, "anchor": [-17.5, 32.0], "waypoint": [-17.5, 32.0], "label": [-10, 40]}, {"n": 12, "title": "第7クレーター", "text": "月面の岩片と直径約22mの衝突痕を近くで観察できます。歩行区間はロープの内側です。", "id": "CRATER 07", "distance": 205.7, "anchor": [-1.12, 53.17], "waypoint": [-1.12, 53.17], "label": [-1, 46]}, {"n": 9, "title": "試料搬送室 E2", "text": "観覧窓の奥で試料台が2枚の扉の間を往復します。搬送中は片方が閉じ、もう片方が開きます。", "id": "SAMPLE LOCK", "distance": 269.0, "anchor": [-0.34, 24.0], "waypoint": [-0.34, 24.0], "label": [8, 24]}, {"n": 5, "title": "ラウンジ", "text": "木のテーブルと窓際のソファが目印です。配膳カウンターの向かい側には緑の栽培棚があります。", "id": "HAB 03", "distance": 275.6, "anchor": [0.0, 17.42], "waypoint": [0.0, 17.42], "label": [-10, 17]}, {"n": 6, "title": "水耕栽培室", "text": "栽培棚を照らす2台の照明は、23秒と24秒で往復します。生育記録の走査線も見てみてください。", "id": "NURSERY", "distance": 278.4, "anchor": [0.0, 14.6], "waypoint": [0.0, 14.6], "label": [11, 13]}, {"n": 8, "title": "与圧通路 T1", "text": "与圧区画をつなぐ通路です。壁の圧力表示に沿って動く小さな目印を探してください。", "id": "PRESSURE TUBE", "distance": 283.3, "anchor": [0.0, 9.75], "waypoint": [0.0, 9.75], "label": [7, 8]}, {"n": 4, "title": "与圧通路・北口", "text": "最初の窓に背を向け、床の目印をたどってください。エアロックを通ると居住棟に着きます。", "id": "TRANSIT", "distance": 292.4, "anchor": [0.0, 0.61], "waypoint": [0.0, 0.61], "label": [-10, 8]}];
+const $=id=>document.getElementById(id);
+const nn=n=>String(n).padStart(2,'0');
+const SVG='http://www.w3.org/2000/svg';
+function draw(parent,kind,attrs,txt){
+ const el=document.createElementNS(SVG,kind);
+ for(const key in attrs)el.setAttribute(key,String(attrs[key]));
+ if(txt)el.textContent=txt;
+ parent.append(el);
+ return el;
+}
+let k=0;
+function select(index){
+ k=(index+stops.length)%stops.length;
+ let q=stops[k];
+ $('photo').src=$('picture').href='Views/shot'+(q.n-1)+'.png';
+ $('photo').alt=q.title+'からの風景';
+ $('step').textContent='順路 '+(k+1)+' / '+stops.length;
+ $('code').textContent=nn(q.n)+'  /  '+q.id;
+ $('meter').textContent=k===0?'START':'START + '+q.distance.toFixed(1)+' m';
+ $('name').textContent=q.title;
+ $('caption').textContent=q.text;
+ buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===k)));
+}
+const buttons=stops.map((q,i)=>{
+ const x=q.label[0]*10,y=q.label[1]*10;
+ const a=q.anchor[0]*10,b=q.anchor[1]*10;
+ const g=draw($('stops'),'g',{role:'button',tabindex:0,'aria-label':nn(q.n)+' '+q.title,'data-no':q.n});
+ draw(g,'path',{d:'M'+x+' '+y+'L'+a+' '+b});
+ draw(g,'circle',{cx:a,cy:b,r:5,class:'anchor'});
+ draw(g,'circle',{cx:x,cy:y,r:38,fill:'transparent'});
+ draw(g,'circle',{cx:x,cy:y,r:28,class:'ring'});
+ draw(g,'text',{x,y:y+8,'text-anchor':'middle'},nn(q.n));
+ g.addEventListener('click',()=>{
+   select(i);
+   if(matchMedia('(max-width:780px)').matches)document.querySelector('section').scrollIntoView({block:'start'});
+ });
+ g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(i)}});
+ return g;
+});
+$('back').onclick=()=>select(k-1);
+$('next').onclick=()=>select(k+1);
+addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    select(k+(e.key==='ArrowLeft'?-1:1));
+    if(buttons.includes(document.activeElement))buttons[k].focus({preventScroll:true});
+ }
+});
+select(0);
+</script>
+</body>
+</html>

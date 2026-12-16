@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Terminator City ｜ Blender で描いた月面都市</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;scroll-padding-top:18px}
+body{max-width:1440px;margin:0 auto;background:#0b1217;color:#e7edef;font:16px/1.75 system-ui,'Yu Gothic UI',sans-serif;padding:clamp(22px,4vw,62px)}
+header,.index,figure>div,figcaption>div,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #354853;padding-bottom:22px}
+a{color:#acdfeb;text-decoration-thickness:1px;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #f9b367;outline-offset:3px}
+a:hover{color:white}
+small{font:600 13px ui-monospace,monospace;letter-spacing:.04em;color:#eeb279}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(27px,4vw,47px);font-weight:600;margin-top:16px}
+h1 span{white-space:nowrap}h2{font-size:clamp(21px,2vw,30px);font-weight:600}
+p{color:#c0ced5}
+.index{justify-content:flex-start;gap:8px;margin:26px 0 36px}
+.index a{border:1px solid #354853;padding:9px 16px;display:flex;align-items:center;gap:12px;font-size:14px;text-decoration:none}
+.index a:hover{background:#22333d}
+figure{padding:20px 0 34px;border-top:1px solid #354853}
+figure>div{margin-bottom:11px}
+figure>div a{font-size:14px}
+figure img{display:block;width:100%;height:auto;margin-bottom:12px;background:#121e25}
+figcaption small{color:#9db2bf}
+footer{padding:26px 0;border-top:1px solid #354853}
+@media(max-width:600px){body{font-size:14px;padding:20px 15px}.index a{font-size:13px;padding:7px 10px;gap:6px}small{font-size:11px}figcaption>div{gap:4px}figure>div{gap:4px}}
+</style>
+<header id="top"><small>TERMINATOR CITY　/　CYCLES</small><a href="../START.html">見学マップへ</a></header>
+<main>
+<h1>Blender で描いた<span>月面都市</span></h1>
+<p>同梱の原本を Cycles で描きました。画像を押すと原寸で開きます。歩行版の画面は見学マップの各地点にあります。</p>
+<nav aria-label="撮影地点" class="index"><a href="#p1"><small>01</small>展望回廊</a>
+<a href="#p23"><small>02</small>居住区を上空から</a>
+<a href="#p6"><small>03</small>試料搬送室 E2</a>
+<a href="#p8"><small>04</small>保守車線</a>
+<a href="#p3"><small>05</small>HAB 03</a>
+<a href="#p14"><small>06</small>水耕栽培室</a>
+<a href="#p25"><small>07</small>点検のための停車</a>
+<a href="#p24"><small>08</small>操縦席</a>
+<a href="#p22"><small>09</small>Ibis 12</a>
+<a href="#p26"><small>10</small>第7クレーター</a>
+<a href="#p21"><small>11</small>全周の展望回廊</a></nav>
+<figure id="p1">
+        <div><small>CAM 01 / Arrival</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_01.png"><img src="TC_01.png" width="1920" height="1080" alt="展望回廊"></a>
+        <figcaption>
+         <div><h2>展望回廊</h2><small>1920 × 1080　/　64 spp</small></div>
+         <p>窓越しに見える保守車、通信アンテナ、その奥の地球。　<a href="../Views/shot0.png">同じ窓からの歩行版を見る</a></p>
+        </figcaption></figure>
+<figure id="p23">
+        <div><small>CAM 23 / Aerial</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_23.png"><img src="TC_23.png" width="1920" height="1080" alt="居住区を上空から"></a>
+        <figcaption>
+         <div><h2>居住区を上空から</h2><small>1920 × 1080　/　64 spp</small></div>
+         <p>手前に与圧棟、奥に都市の中枢部。外側の歩廊をたどると、通信局の側面へ出られます。　</p>
+        </figcaption></figure>
+<figure id="p6">
+        <div><small>CAM 06 / Cargo</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_06.png"><img src="TC_06.png" width="1920" height="1080" alt="試料搬送室 E2"></a>
+        <figcaption>
+         <div><h2>試料搬送室 E2</h2><small>1920 × 1080　/　64 spp</small></div>
+         <p>居住区に戻る試料の搬送台と、室内の圧力を示す指針。　</p>
+        </figcaption></figure>
+<figure id="p8">
+        <div><small>CAM 08 / Services</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_08.png"><img src="TC_08.png" width="1920" height="1080" alt="保守車線"></a>
+        <figcaption>
+         <div><h2>保守車線</h2><small>1920 × 1080　/　64 spp</small></div>
+         <p>地表近くから見上げる保守車と通信塔。　</p>
+        </figcaption></figure>
+<figure id="p3">
+        <div><small>CAM 03 / Glasshouse</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_03.png"><img src="TC_03.png" width="1920" height="1080" alt="HAB 03"></a>
+        <figcaption>
+         <div><h2>HAB 03</h2><small>1920 × 1080　/　64 spp</small></div>
+         <p>窓から差し込む光と、テーブルを囲む談話席。　</p>
+        </figcaption></figure>
+<figure id="p14">
+        <div><small>CAM 14 / Seedlings</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_14.png"><img src="TC_14.png" width="1920" height="1080" alt="水耕栽培室"></a>
+        <figcaption>
+         <div><h2>水耕栽培室</h2><small>1920 × 1080　/　48 spp</small></div>
+         <p>生育を記録する表示器と、栽培棚の照明。　</p>
+        </figcaption></figure>
+<figure id="p25">
+        <div><small>CAM 25 / Survey tool</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_25.png"><img src="TC_25.png" width="1920" height="1080" alt="点検のための停車"></a>
+        <figcaption>
+         <div><h2>点検のための停車</h2><small>1920 × 1080　/　48 spp</small></div>
+         <p>Kestrel 06 の前面アームと月面を照らすセンサー。　</p>
+        </figcaption></figure>
+<figure id="p24">
+        <div><small>CAM 24 / Kestrel 06</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_24.png"><img src="TC_24.png" width="1920" height="1080" alt="操縦席"></a>
+        <figcaption>
+         <div><h2>操縦席</h2><small>1920 × 1080　/　48 spp</small></div>
+         <p>機体の内側から、運転用パネルと車道を見下ろします。　</p>
+        </figcaption></figure>
+<figure id="p22">
+        <div><small>CAM 22 / Ibis 12</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_22.png"><img src="TC_22.png" width="1920" height="1080" alt="Ibis 12"></a>
+        <figcaption>
+         <div><h2>Ibis 12</h2><small>1920 × 1080　/　48 spp</small></div>
+         <p>補給船が太陽電池を広げた着陸地点。　</p>
+        </figcaption></figure>
+<figure id="p26">
+        <div><small>CAM 26 / Outer transect</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_26.png"><img src="TC_26.png" width="1920" height="1080" alt="第7クレーター"></a>
+        <figcaption>
+         <div><h2>第7クレーター</h2><small>1920 × 1080　/　48 spp</small></div>
+         <p>調査区の地表と、斜面の下に落ちる影。　</p>
+        </figcaption></figure>
+<figure id="p21">
+        <div><small>CAM 21 / Terminator City</small><a href="#top">一覧へ ↑</a></div>
+        <a href="TC_21_360.png"><img src="TC_21_360.png" width="4096" height="2048" alt="全周の展望回廊"></a>
+        <figcaption>
+         <div><h2>全周の展望回廊</h2><small>4096 × 2048　/　24 spp</small></div>
+         <p>一周を横長に展開した画像です。球面表示に切り替えて、回廊の前後を見渡せます。　<a href="../Preview/Observatory360.html">球面で見渡す</a></p>
+        </figcaption></figure>
+</main>
+<footer><a href="../START.html">見学マップへ</a><a href="../Preview/TerminatorCity.html">展望回廊から歩く →</a></footer>
+</html>

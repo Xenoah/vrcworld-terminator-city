@@ -1,5 +1,5 @@
-"""Verify private distribution checksums, Windows-safe names, local links and nested package bytes.
-Run with  python tests/archive.py path/to/TerminatorCity_PC.zip
+"""Verify GitHub archive and distribution checksums, Windows-safe names, local links and nested package bytes.
+Run with  python Source/tests/archive.py path/to/vrcworld-terminator-city-main.zip
 """
 import posixpath,argparse,hashlib,io,json,re,tarfile,unicodedata,zipfile
 from pathlib import Path,PurePosixPath
@@ -22,15 +22,23 @@ class Anchors(HTMLParser):
                 if k in ('href','src') and v:self.urls.append(v)
 def check(path):
     with zipfile.ZipFile(path) as z:
-        names=z.namelist();datafiles={n for n in names if n!='SHA256SUMS.txt'}
+        if not __debug__: raise RuntimeError('Verification needs Python without -O')
+        raw=z.namelist()
+        root='' if 'SHA256SUMS.txt' in raw else next(n[:-len('SHA256SUMS.txt')] for n in raw if n.endswith('/SHA256SUMS.txt'))
+        assert not root or (root.count('/')==1 and canonical(root[:-1]))
+        assert all(n.startswith(root) for n in raw)
+        files=[i for i in z.infolist() if not i.is_dir()]
+        assert all(i.external_attr>>28 in (0,8) for i in files)
+        names=[i.filename[len(root):] for i in files if i.filename[len(root):] not in ('.gitattributes','.gitignore')]
+        datafiles={n for n in names if n!='SHA256SUMS.txt'}
         assert len({canonical(n) for n in names})==len(names)
-        assert all(i.external_attr>>28 in (0,8) and not i.is_dir() for i in z.infolist())
+        def item(name):return z.read(root+name)
         longest=max(names,key=len)
-        hashes=[line.split('  ',1) for line in z.read('SHA256SUMS.txt').decode().splitlines()]
+        hashes=[line.split('  ',1) for line in item('SHA256SUMS.txt').decode().splitlines()]
         assert len(hashes)==len(datafiles) and set(n for h,n in hashes)==datafiles
         count=0;external=0
         for digest,name in hashes:
-            data=z.read(name)
+            data=item(name)
             assert digest==sha(data)
             if name.endswith('.md'):links=re.findall(r'\]\(([^)]+)\)',data.decode())
             elif name in ('START.html','Cycles/index.html'):
@@ -49,7 +57,7 @@ def check(path):
                     assert wanted in datafiles or any(n.startswith(wanted+'/') for n in datafiles),(name,wanted)
                     count+=1
         members={}
-        with tarfile.open(fileobj=io.BytesIO(z.read('TerminatorCity.unitypackage')),mode='r:gz') as package:
+        with tarfile.open(fileobj=io.BytesIO(item('TerminatorCity.unitypackage')),mode='r:gz') as package:
             for f in package:
                 assert f.isfile() or f.isdir()
                 if f.isdir():continue
@@ -64,11 +72,11 @@ def check(path):
             assert re.search(('^guid: '+uid+'$').encode(),record['asset.meta'],re.M)
             for field,n in [('asset.meta',key+'.meta'),('asset',key)]:
                 if field in record:
-                    assert n not in matched and n in datafiles and sha(record[field])==sha(z.read(n)),n
+                    assert n not in matched and n in datafiles and sha(record[field])==sha(item(n)),n
                     matched.add(n)
                 else:assert field=='asset' and b'folderAsset: yes' in record['asset.meta']
         assert matched=={n for n in datafiles if n.startswith('Assets/')}
-        return dict(file_sha256=sha(path.read_bytes()),zip_entries=len(names),uncompressed=sum(i.file_size for i in z.infolist()),
+        return dict(file_sha256=sha(path.read_bytes()),zip_entries=len(raw),checked_entries=len(names),uncompressed=sum(i.file_size for i in z.infolist()),
             size=path.stat().st_size,sha256_matches=len(hashes),casefold_unique=True,largest_relative_path=longest,
             utf16_units_longest_path=max(len(n.encode('utf-16-le'))//2 for n in names),
             matched_local_links=count,external_doc_links_unread=external,unitypackage_records=len(members),identical_assets=len(matched),active_scene=next(n for n in names if n.endswith('.unity')))

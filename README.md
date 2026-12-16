@@ -6,17 +6,19 @@
 
 ## データの入手と使い方
 
-**[配布版のダウンロード](https://github.com/Xenoah/vrcworld-terminator-city/releases/latest)** から `TerminatorCity_PC.zip` を選んでください。同じページの `SHA256SUMS.txt` と照合してから、フォルダー構成を保って展開します。Windows PowerShell では `Get-FileHash .\TerminatorCity_PC.zip -Algorithm SHA256` で値を確認できます。
+**[制作データ一式をダウンロード](https://github.com/Xenoah/vrcworld-terminator-city/archive/refs/heads/main.zip)**　GitHub の **Code → Download ZIP** と同じ内容です。すべて展開してフォルダー内の `START.html` を開いてください。Git で取得する場合も同じ配置です。
 
 | 目的 | 開くもの |
 | --- | --- |
 | 作品を歩く | 展開したフォルダーの `START.html` から WebGL 2 用の歩行版を開きます。ドラッグで視線を変え、WASD で歩き、T でツアーを再生します。 |
 | 映像と全周画像を見る | `Preview/TerminatorCity_Tour.mp4` は54秒の無音ツアーです。`Preview/Observatory360.html` では展望回廊を見回せます。 |
 | Blender で編集する | [Blender/TerminatorCity.blend](Blender/TerminatorCity.blend) を Blender 4.3.2 で開きます。画像11枚を内蔵し、1単位は1mです。Space で100秒のループを再生します。自動スクリプト実行は不要です。 |
-| 別の3Dソフトで開く | 配布版の `Exchange/TerminatorCity.glb` に形状・材質・アニメーションをまとめています。 |
-| 生成工程をたどる | [Source/src](Source/src) に造形、ベイク、Unity・GLB 書き出し、ブラウザー版のコードがあります。詳しい環境と手順は配布版の `README.ja.md` を参照してください。 |
+| 別の3Dソフトで開く | [Exchange/TerminatorCity.glb](Exchange/TerminatorCity.glb) に形状・材質・アニメーションをまとめています。 |
+| 生成工程をたどる | [Source/src](Source/src) に造形、ベイク、Unity・GLB 書き出し、ブラウザー版のコードがあります。詳しい環境と手順は[詳細ガイド](README.ja.md) を参照してください。 |
 
-Git の main ブランチには編集用の原本、Unity 用アセット、生成と検査のコード、検査結果の集計、代表画像を置いています。動画、ブラウザー版、全周画像、GLB、全画像と詳細ガイドを含む一式は上記の配布版に収録しました。
+[詳細ガイド](README.ja.md) に各操作と再生成手順があります。ブラウザーでローカル HTML を開けない場合は、展開フォルダー内で `python -m http.server 8765 --bind 127.0.0.1` を実行し、同じ PC から [見学マップ](http://127.0.0.1:8765/START.html) にアクセスします。終了は Ctrl+C です。
+
+整合性を確認する場合は、[SHA256SUMS.txt](SHA256SUMS.txt) がある場所で `sha256sum -c SHA256SUMS.txt` を実行できます。Python 3 では `python Source/tests/archive.py ../vrcworld-terminator-city-main.zip` で ZIP 自体のハッシュ、各ファイル、リンク、Unity パッケージ内のアセットと展開版の一致を確認できます。末尾は取得した ZIP のパスを指定してください。
 
 ## Unity で開く
 
