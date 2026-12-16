@@ -54,7 +54,7 @@ def check(path):
                     assert not v.scheme and not v.netloc
                     wanted=posixpath.normpath((PurePosixPath(name).parent/unquote(v.path)).as_posix()) if v.path else name
                     assert canonical(wanted)
-                    assert wanted in datafiles or any(n.startswith(wanted+'/') for n in datafiles),(name,wanted)
+                    assert wanted in names or any(n.startswith(wanted+'/') for n in datafiles),(name,wanted)
                     count+=1
         members={}
         with tarfile.open(fileobj=io.BytesIO(item('TerminatorCity.unitypackage')),mode='r:gz') as package:
